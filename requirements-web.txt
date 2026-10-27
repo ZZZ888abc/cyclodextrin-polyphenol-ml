@@ -1,0 +1,4 @@
+# Python 3.12 (64-bit). Use a separate environment for SDF input support.
+# Keep the submitted model's exact inference dependency versions.
+-r requirements.txt
+rdkit==2024.3.6

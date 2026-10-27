@@ -1,0 +1,34 @@
+{
+  "status": "QC_PASSED",
+  "offline_rebuild_byte_identical": true,
+  "training": {
+    "rows": 32,
+    "conformers": 103,
+    "fingerprint_shape": [
+      32,
+      2048
+    ],
+    "independent_formula_max_absolute_error": 1.7763568394002505e-15,
+    "hash_checks_passed": true
+  },
+  "external_tannic_acid": {
+    "rows": 1,
+    "conformers": 5,
+    "fingerprint_shape": [
+      1,
+      2048
+    ],
+    "independent_formula_max_absolute_error": 1.1102230246251565e-16,
+    "hash_checks_passed": true
+  },
+  "output_sha256": {
+    "new_features.csv": "53973c07427941e36e5667dd548cbd9c737fbf7e920df1b9361648003f3ac0eb",
+    "fingerprints.json": "44aabff62d9f353e40e5da6a094146b97e63bc80940cab64c85d9e84bf9142af",
+    "feature_provenance.json": "e3b415adc73bc725326efe5a7a7232b71ca85eccd5f40d3bcad7c773aac9500f",
+    "tannic_new_features.csv": "5f7415fddfa961c283f2e3ea103dd21547e87769bd63aaf8baa8bd423af14f74",
+    "tannic_fingerprints.json": "75b57aeef3d17c9421e4f0567237b91e2bc3a4578980bd699f28aae5079a7a75",
+    "tannic_feature_provenance.json": "c2cc30e5e93b1e82899a36cc5a8d15612815f630d8cf89da420af24428f34ed2"
+  },
+  "verification_script_sha256": "21154bd044b614094243d896b5ecfc29b2d1d9368306e1bbf68b4a9f84453b05",
+  "no_fit_or_docking_performed": true
+}

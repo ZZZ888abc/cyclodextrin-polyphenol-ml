@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.pytest_cache/
+.ipynb_checkpoints/
+web_outputs/
+.DS_Store
+logs/*.json
+results/verify_morin.csv

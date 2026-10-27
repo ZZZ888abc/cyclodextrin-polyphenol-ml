@@ -1,0 +1,56 @@
+{
+  "artifact_type": "formal_local_docking_subrun_config",
+  "attempt_id": "VINA__PP030__neutral_keto_enol__gc02__H_BETA_CD__hc01__s03__a0001",
+  "attempt_index": 1,
+  "contract_sha256": "1224cabd919c689e40db08734b406a9b05a916ceab0f35d2c32aa1953bb0f401",
+  "cpu_threads": 1,
+  "energy_range_kcal_mol": 8.0,
+  "execution_environment_sha256": "ae67619c80f74e9ec0daea686d2da209c9d18566e0e6cd0769472e545208a0d8",
+  "exhaustiveness": 32,
+  "formal_charge": 0,
+  "guest_conformer_rank": 2,
+  "guest_conformer_sha256": "8631a5f1ab6e5b07a4c3aad4d9238f9b4213cf2710009b93d1d9757cbe6cd27c",
+  "guest_id": "PP030",
+  "host_conformer_rank": 1,
+  "host_conformer_sha256": "8f530a428679e87071c4aea10e72377a5f7a3f2b00d8056b632c0a3a9918b517",
+  "host_model_id": "H_BETA_CD",
+  "ligand_pdbqt": {
+    "file": "docking/inclusion/local_v1.0/prepared/ligands/PP030__neutral_keto_enol__gc02.pdbqt",
+    "sha256": "620605bc105ac55e55173350ddda1fa832a4fc024b42318401cfb9a0f2071789"
+  },
+  "microstate_id": "neutral_keto_enol",
+  "minimum_pose_rmsd_A": 1.0,
+  "num_modes": 20,
+  "output_files": {
+    "log": "docking/inclusion/local_v1.0/runs/DOCKPAIR__H_BETA_CD__PP030/VINA__PP030__neutral_keto_enol__gc02__H_BETA_CD__hc01__s03/attempts/attempt_0001/vina.log",
+    "metrics": "docking/inclusion/local_v1.0/runs/DOCKPAIR__H_BETA_CD__PP030/VINA__PP030__neutral_keto_enol__gc02__H_BETA_CD__hc01__s03/attempts/attempt_0001/metrics.json",
+    "poses": "docking/inclusion/local_v1.0/runs/DOCKPAIR__H_BETA_CD__PP030/VINA__PP030__neutral_keto_enol__gc02__H_BETA_CD__hc01__s03/attempts/attempt_0001/poses.pdbqt"
+  },
+  "pair_id": "DOCKPAIR__H_BETA_CD__PP030",
+  "plan_row_sha256": "c1b3c9bd01f614c0b98c412666a0589ef43063f552c609f649b1e755ea0eff69",
+  "raw_modes_retained": 10,
+  "receptor_pdbqt": {
+    "file": "docking/inclusion/local_v1.0/prepared/receptors/H_BETA_CD__hc01.pdbqt",
+    "sha256": "ac79f04d0993bec2ce8ae7119ca265bdd4b487b3383431133f2d2d2ba71efe3a"
+  },
+  "schema_version": "1.1.0",
+  "scientific_ranking_allowed": false,
+  "scoring": "vina",
+  "search_box": {
+    "center_A": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_A": [
+      30.0,
+      30.0,
+      30.0
+    ]
+  },
+  "seed": 26082703,
+  "seed_index": 3,
+  "software": "AutoDock Vina",
+  "software_version": "1.2.7",
+  "subrun_id": "VINA__PP030__neutral_keto_enol__gc02__H_BETA_CD__hc01__s03"
+}

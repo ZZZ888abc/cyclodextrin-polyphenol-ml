@@ -1,0 +1,11 @@
+rank,pair_id,host_id,guest_id,guest_name,guest_scaffold,mean_vina_score_kcal_mol,score_sd_kcal_mol,source_subrun_count,engineering_pass_pose_fraction,geometry_cluster_support_fraction
+1,DOCKPAIR__H_BETA_CD__PP008,H_BETA_CD,PP008,epigallocatechin_gallate_EGCG,gallated_flavan_3_ol,-7.05553333,0.29449109,45,1.0,0.62222222
+2,DOCKPAIR__H_GAMMA_CD__PP008,H_GAMMA_CD,PP008,epigallocatechin_gallate_EGCG,gallated_flavan_3_ol,-7.03771111,0.28439961,45,1.0,0.4
+3,DOCKPAIR__H_GAMMA_CD__PP005,H_GAMMA_CD,PP005,catechin_gallate_CG,gallated_flavan_3_ol,-6.66646667,0.21255353,45,1.0,0.57777778
+4,DOCKPAIR__H_BETA_CD__PP018,H_BETA_CD,PP018,hesperetin,flavanone,-6.40306667,0.27699927,45,1.0,0.53333333
+5,DOCKPAIR__H_BETA_CD__PP004,H_BETA_CD,PP004,epigallocatechin_EGC,flavan_3_ol,-6.36824444,0.26097392,45,1.0,0.66666667
+6,DOCKPAIR__H_GAMMA_CD__PP011,H_GAMMA_CD,PP011,myricetin,flavonol,-6.35822222,0.11647487,9,1.0,0.66666667
+7,DOCKPAIR__H_BETA_CD__PP013,H_BETA_CD,PP013,luteolin,flavone,-6.34905556,0.17181498,18,1.0,0.66666667
+8,DOCKPAIR__H_BETA_CD__PP029,H_BETA_CD,PP029,ellagic_acid,ellagic_acid_polyphenol,-6.23577778,0.14594503,9,1.0,0.77777778
+9,DOCKPAIR__H_BETA_CD__PP015,H_BETA_CD,PP015,baicalein,flavone,-6.19033333,0.08175573,9,1.0,1.0
+10,DOCKPAIR__H_BETA_CD__PP016,H_BETA_CD,PP016,chrysin,flavone,-6.06955556,0.03396113,9,1.0,1.0

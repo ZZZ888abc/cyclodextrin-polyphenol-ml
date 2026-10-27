@@ -1,0 +1,56 @@
+{
+  "artifact_type": "formal_local_docking_subrun_config",
+  "attempt_id": "VINA__PP027__neutral__gc02__H_BETA_CD__hc01__s03__a0001",
+  "attempt_index": 1,
+  "contract_sha256": "1224cabd919c689e40db08734b406a9b05a916ceab0f35d2c32aa1953bb0f401",
+  "cpu_threads": 1,
+  "energy_range_kcal_mol": 8.0,
+  "execution_environment_sha256": "ae67619c80f74e9ec0daea686d2da209c9d18566e0e6cd0769472e545208a0d8",
+  "exhaustiveness": 32,
+  "formal_charge": 0,
+  "guest_conformer_rank": 2,
+  "guest_conformer_sha256": "de5eb9cda37d7d89dd12898527b4c11102e200bfa4cba03f608c8c215473ec9d",
+  "guest_id": "PP027",
+  "host_conformer_rank": 1,
+  "host_conformer_sha256": "8f530a428679e87071c4aea10e72377a5f7a3f2b00d8056b632c0a3a9918b517",
+  "host_model_id": "H_BETA_CD",
+  "ligand_pdbqt": {
+    "file": "docking/inclusion/local_v1.0/prepared/ligands/PP027__neutral__gc02.pdbqt",
+    "sha256": "91e7108dfae9ae9d6501b19347fac9b48d3530b0ccea865a0a8ea89ebdfbc106"
+  },
+  "microstate_id": "neutral",
+  "minimum_pose_rmsd_A": 1.0,
+  "num_modes": 20,
+  "output_files": {
+    "log": "docking/inclusion/local_v1.0/runs/DOCKPAIR__H_BETA_CD__PP027/VINA__PP027__neutral__gc02__H_BETA_CD__hc01__s03/attempts/attempt_0001/vina.log",
+    "metrics": "docking/inclusion/local_v1.0/runs/DOCKPAIR__H_BETA_CD__PP027/VINA__PP027__neutral__gc02__H_BETA_CD__hc01__s03/attempts/attempt_0001/metrics.json",
+    "poses": "docking/inclusion/local_v1.0/runs/DOCKPAIR__H_BETA_CD__PP027/VINA__PP027__neutral__gc02__H_BETA_CD__hc01__s03/attempts/attempt_0001/poses.pdbqt"
+  },
+  "pair_id": "DOCKPAIR__H_BETA_CD__PP027",
+  "plan_row_sha256": "2697708972adfb6e82c5fe175f1f74a7536c972b9b6e3e62d09e94fcb75b1097",
+  "raw_modes_retained": 10,
+  "receptor_pdbqt": {
+    "file": "docking/inclusion/local_v1.0/prepared/receptors/H_BETA_CD__hc01.pdbqt",
+    "sha256": "ac79f04d0993bec2ce8ae7119ca265bdd4b487b3383431133f2d2d2ba71efe3a"
+  },
+  "schema_version": "1.1.0",
+  "scientific_ranking_allowed": false,
+  "scoring": "vina",
+  "search_box": {
+    "center_A": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_A": [
+      30.0,
+      30.0,
+      30.0
+    ]
+  },
+  "seed": 26082703,
+  "seed_index": 3,
+  "software": "AutoDock Vina",
+  "software_version": "1.2.7",
+  "subrun_id": "VINA__PP027__neutral__gc02__H_BETA_CD__hc01__s03"
+}

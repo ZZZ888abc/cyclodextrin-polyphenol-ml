@@ -1,0 +1,19 @@
+{
+  "source_name": "polyphenol_library.csv",
+  "source_sha256": "58c889a6f05f73667442763c7ad9a8ccfbb01fccd97b4ae46c2c65bf6668d7a6",
+  "selected_columns": [
+    "guest_id",
+    "common_name",
+    "chinese_name",
+    "source_database",
+    "source_id",
+    "chebi_id",
+    "isomeric_smiles",
+    "inchikey",
+    "major_microstate",
+    "guest_formal_charge",
+    "identity_review_date",
+    "microstate_evidence_summary"
+  ],
+  "purpose": "Identity annotation only; not additional training observations or features."
+}

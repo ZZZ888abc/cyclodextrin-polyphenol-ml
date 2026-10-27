@@ -1,0 +1,56 @@
+{
+  "artifact_type": "formal_local_docking_subrun_config",
+  "attempt_id": "VINA__PP028__anion_m1_carboxylate__gc04__H_BETA_CD__hc03__s01__a0001",
+  "attempt_index": 1,
+  "contract_sha256": "1224cabd919c689e40db08734b406a9b05a916ceab0f35d2c32aa1953bb0f401",
+  "cpu_threads": 1,
+  "energy_range_kcal_mol": 8.0,
+  "execution_environment_sha256": "ae67619c80f74e9ec0daea686d2da209c9d18566e0e6cd0769472e545208a0d8",
+  "exhaustiveness": 32,
+  "formal_charge": -1,
+  "guest_conformer_rank": 4,
+  "guest_conformer_sha256": "a03c67cbff7480efc77511dc34c770c4daa649fbb4bd339e8a65471dfadca6da",
+  "guest_id": "PP028",
+  "host_conformer_rank": 3,
+  "host_conformer_sha256": "7e1ff181673fe1ca2df00a335390dea25872a635a867a0adad06a685882ae0ef",
+  "host_model_id": "H_BETA_CD",
+  "ligand_pdbqt": {
+    "file": "docking/inclusion/local_v1.0/prepared/ligands/PP028__anion_m1_carboxylate__gc04.pdbqt",
+    "sha256": "51625c09d83c43bc4573310a76802f4c37f70dea23db569e4c4b02fff2f4e64a"
+  },
+  "microstate_id": "anion_m1_carboxylate",
+  "minimum_pose_rmsd_A": 1.0,
+  "num_modes": 20,
+  "output_files": {
+    "log": "docking/inclusion/local_v1.0/runs/DOCKPAIR__H_BETA_CD__PP028/VINA__PP028__anion_m1_carboxylate__gc04__H_BETA_CD__hc03__s01/attempts/attempt_0001/vina.log",
+    "metrics": "docking/inclusion/local_v1.0/runs/DOCKPAIR__H_BETA_CD__PP028/VINA__PP028__anion_m1_carboxylate__gc04__H_BETA_CD__hc03__s01/attempts/attempt_0001/metrics.json",
+    "poses": "docking/inclusion/local_v1.0/runs/DOCKPAIR__H_BETA_CD__PP028/VINA__PP028__anion_m1_carboxylate__gc04__H_BETA_CD__hc03__s01/attempts/attempt_0001/poses.pdbqt"
+  },
+  "pair_id": "DOCKPAIR__H_BETA_CD__PP028",
+  "plan_row_sha256": "2aa92d3097ab5348eb1c677ee9c829a9263d708e16069adc2ffe8b9caa82aabd",
+  "raw_modes_retained": 10,
+  "receptor_pdbqt": {
+    "file": "docking/inclusion/local_v1.0/prepared/receptors/H_BETA_CD__hc03.pdbqt",
+    "sha256": "479f541060e80e06f49443c57c29b6abe29770865659f0cf26293bd42f42e8ff"
+  },
+  "schema_version": "1.1.0",
+  "scientific_ranking_allowed": false,
+  "scoring": "vina",
+  "search_box": {
+    "center_A": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_A": [
+      30.0,
+      30.0,
+      30.0
+    ]
+  },
+  "seed": 26082701,
+  "seed_index": 1,
+  "software": "AutoDock Vina",
+  "software_version": "1.2.7",
+  "subrun_id": "VINA__PP028__anion_m1_carboxylate__gc04__H_BETA_CD__hc03__s01"
+}

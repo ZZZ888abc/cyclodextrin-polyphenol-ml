@@ -1,0 +1,102 @@
+{
+  "candidates": [
+    {
+      "family": "host_mean",
+      "alpha": null,
+      "inner_mae": 0.540668470546875
+    },
+    {
+      "family": "mw",
+      "alpha": 0.1,
+      "inner_mae": 0.3604018837625862
+    },
+    {
+      "family": "mw",
+      "alpha": 1.0,
+      "inner_mae": 0.3600770509928107
+    },
+    {
+      "family": "mw",
+      "alpha": 10.0,
+      "inner_mae": 0.37982252532405053
+    },
+    {
+      "family": "mw",
+      "alpha": 100.0,
+      "inner_mae": 0.5740458470054558
+    },
+    {
+      "family": "additive",
+      "alpha": 0.1,
+      "inner_mae": 0.22949495459039615
+    },
+    {
+      "family": "additive",
+      "alpha": 1.0,
+      "inner_mae": 0.22636363001046514
+    },
+    {
+      "family": "additive",
+      "alpha": 10.0,
+      "inner_mae": 0.27825912116650997
+    },
+    {
+      "family": "additive",
+      "alpha": 100.0,
+      "inner_mae": 0.4574174923745506
+    },
+    {
+      "family": "interaction",
+      "alpha": 0.1,
+      "inner_mae": 0.2018409566457964
+    },
+    {
+      "family": "interaction",
+      "alpha": 1.0,
+      "inner_mae": 0.19909244515046745
+    },
+    {
+      "family": "interaction",
+      "alpha": 10.0,
+      "inner_mae": 0.2594850718258171
+    },
+    {
+      "family": "interaction",
+      "alpha": 100.0,
+      "inner_mae": 0.4368639257921903
+    },
+    {
+      "family": "shape_interaction",
+      "alpha": 1.0,
+      "inner_mae": 0.1837254528601163
+    },
+    {
+      "family": "shape_interaction",
+      "alpha": 10.0,
+      "inner_mae": 0.22778050973055408
+    },
+    {
+      "family": "shape_interaction",
+      "alpha": 100.0,
+      "inner_mae": 0.4408040922282397
+    },
+    {
+      "family": "fingerprint_kernel",
+      "alpha": 1.0,
+      "inner_mae": 0.16496240963567596
+    },
+    {
+      "family": "fingerprint_kernel",
+      "alpha": 10.0,
+      "inner_mae": 0.23522803072621565
+    },
+    {
+      "family": "fingerprint_kernel",
+      "alpha": 100.0,
+      "inner_mae": 0.42311823820660427
+    }
+  ],
+  "selected_family": "fingerprint_kernel",
+  "selected_alpha": 1.0,
+  "nested_validation_rerun": false
+}

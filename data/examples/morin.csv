@@ -1,0 +1,4 @@
+guest_id,host_model_id,cd_type,formal_charge,molecular_weight,tpsa,hbd,hba,rotatable_bonds,aromatic_rings,phenolic_oxygen_count,parent_smiles
+NEW_MORIN_CID5281670,H_ALPHA_CD,alpha,0,302.23799999999994,131.36,5,7,1,3,5,O=c1c(O)c(-c2ccc(O)cc2O)oc2cc(O)cc(O)c12
+NEW_MORIN_CID5281670,H_BETA_CD,beta,0,302.23799999999994,131.36,5,7,1,3,5,O=c1c(O)c(-c2ccc(O)cc2O)oc2cc(O)cc(O)c12
+NEW_MORIN_CID5281670,H_GAMMA_CD,gamma,0,302.23799999999994,131.36,5,7,1,3,5,O=c1c(O)c(-c2ccc(O)cc2O)oc2cc(O)cc(O)c12

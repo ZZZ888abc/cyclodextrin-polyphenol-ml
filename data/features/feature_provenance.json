@@ -1,0 +1,1621 @@
+{
+  "distinct_fingerprints": 32,
+  "ensemble_policy": "Use every conformer in each frozen primary microstate SDF, equally weighted; no energy, docking score, pose, host outcome, or model outcome filtering. All hydrogens are removed before mass-weighted shape calculations. For PP030, the frozen parent is diketo curcumin and the primary docking microstate is neutral_keto_enol. Its central enol E/Z is unspecified in the microstate SMILES and instantiated by the frozen coordinates; retain all such frozen conformers and require every explicitly defined stereo element. Parent fingerprints always use the frozen neutral parent SMILES, preserving the distinction between parent identity and docking microstate.",
+  "feature_definitions": {
+    "formal_charge": "Frozen primary microstate charge; checked against all three original CD training pair rows",
+    "npr1_mean": "Arithmetic mean of Descriptors3D.NPR1 over all primary SDF conformers; heavy atoms only; useAtomicMasses=True; dimensionless",
+    "npr2_mean": "Arithmetic mean of Descriptors3D.NPR2 over all primary SDF conformers; heavy atoms only; useAtomicMasses=True; dimensionless",
+    "radius_of_gyration_mean_A": "Arithmetic mean of Descriptors3D.RadiusOfGyration over all primary SDF conformers; heavy atoms only; useAtomicMasses=True; Angstrom"
+  },
+  "fingerprint_shape": [
+    32,
+    2048
+  ],
+  "guest_count": 32,
+  "guests": [
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "213646349",
+          "frozen_energy_kcal_mol_metadata_only": "41.95167503",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@@H](O)C2",
+          "npr1": 0.26535860565366476,
+          "npr2": 0.9155864244212542,
+          "radius_of_gyration_A": 3.475334370243835,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "213646349",
+          "frozen_energy_kcal_mol_metadata_only": "43.08370962",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@@H](O)C2",
+          "npr1": 0.18527233303653212,
+          "npr2": 0.8888542180760812,
+          "radius_of_gyration_A": 3.702251573095591,
+          "rank": 2
+        },
+        {
+          "etkdg_seed_metadata_only": "213646349",
+          "frozen_energy_kcal_mol_metadata_only": "43.17758838",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@@H](O)C2",
+          "npr1": 0.16612653532872418,
+          "npr2": 0.8946950720365744,
+          "radius_of_gyration_A": 3.751889122242639,
+          "rank": 3
+        },
+        {
+          "etkdg_seed_metadata_only": "213646349",
+          "frozen_energy_kcal_mol_metadata_only": "43.26336096",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@@H](O)C2",
+          "npr1": 0.1836371259853685,
+          "npr2": 0.8795776756964042,
+          "radius_of_gyration_A": 3.706214412067174,
+          "rank": 4
+        },
+        {
+          "etkdg_seed_metadata_only": "213646349",
+          "frozen_energy_kcal_mol_metadata_only": "44.03056525",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@@H](O)C2",
+          "npr1": 0.3236036055514927,
+          "npr2": 0.8733250803176016,
+          "radius_of_gyration_A": 3.3760896095972788,
+          "rank": 5
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP001",
+      "microstate_smiles_source": "Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@@H](O)C2",
+      "n_confs": 5,
+      "parent_inchikey": "PFTAWBLQPZVEMU-DZGCQCFKSA-N",
+      "parent_pubchem_cid": "9064",
+      "parent_smiles_canonical": "Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@@H](O)C2",
+      "parent_smiles_source": "C1[C@@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP001__neutral.sdf",
+      "primary_sdf_sha256": "8ea10283f2136c3f34dca1b7ff15fb9a3d6c28299b25f14c7172c39bd4387ad1"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "157860017",
+          "frozen_energy_kcal_mol_metadata_only": "43.50509906",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@H](O)C2",
+          "npr1": 0.1705619911284887,
+          "npr2": 0.9059107889080336,
+          "radius_of_gyration_A": 3.6936767317103882,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "157860017",
+          "frozen_energy_kcal_mol_metadata_only": "44.14455398",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@H](O)C2",
+          "npr1": 0.15982257792199672,
+          "npr2": 0.9289186312475185,
+          "radius_of_gyration_A": 3.7443450484535776,
+          "rank": 2
+        },
+        {
+          "etkdg_seed_metadata_only": "157860017",
+          "frozen_energy_kcal_mol_metadata_only": "47.47162123",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@H](O)C2",
+          "npr1": 0.3452901917783166,
+          "npr2": 0.8564563374537577,
+          "radius_of_gyration_A": 3.3376692219558413,
+          "rank": 3
+        },
+        {
+          "etkdg_seed_metadata_only": "157860017",
+          "frozen_energy_kcal_mol_metadata_only": "47.86983880",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@H](O)C2",
+          "npr1": 0.3391654342342437,
+          "npr2": 0.862614601335535,
+          "radius_of_gyration_A": 3.3447736234846164,
+          "rank": 4
+        },
+        {
+          "etkdg_seed_metadata_only": "157860017",
+          "frozen_energy_kcal_mol_metadata_only": "48.03146477",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@H](O)C2",
+          "npr1": 0.3567755433578489,
+          "npr2": 0.8939853979653639,
+          "radius_of_gyration_A": 3.3318118716307996,
+          "rank": 5
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP002",
+      "microstate_smiles_source": "Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@H](O)C2",
+      "n_confs": 5,
+      "parent_inchikey": "PFTAWBLQPZVEMU-UKRRQHHQSA-N",
+      "parent_pubchem_cid": "72276",
+      "parent_smiles_canonical": "Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@H](O)C2",
+      "parent_smiles_source": "C1[C@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP002__neutral.sdf",
+      "primary_sdf_sha256": "062f76d9a6613807e4b1fb4abb2814099e693e893815df74540f4e611f4a2fb6"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "2042795811",
+          "frozen_energy_kcal_mol_metadata_only": "40.23335809",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1cc(O)c(O)c(O)c1)[C@@H](O)C2",
+          "npr1": 0.18548965989120345,
+          "npr2": 0.8926644414116486,
+          "radius_of_gyration_A": 3.8101056302768304,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "2042795811",
+          "frozen_energy_kcal_mol_metadata_only": "41.06922686",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1cc(O)c(O)c(O)c1)[C@@H](O)C2",
+          "npr1": 0.1883739245841151,
+          "npr2": 0.9172914068325724,
+          "radius_of_gyration_A": 3.8094203519924075,
+          "rank": 2
+        },
+        {
+          "etkdg_seed_metadata_only": "2042795811",
+          "frozen_energy_kcal_mol_metadata_only": "42.45575301",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1cc(O)c(O)c(O)c1)[C@@H](O)C2",
+          "npr1": 0.2813008417858256,
+          "npr2": 0.891451164539022,
+          "radius_of_gyration_A": 3.5231491254150877,
+          "rank": 3
+        },
+        {
+          "etkdg_seed_metadata_only": "2042795811",
+          "frozen_energy_kcal_mol_metadata_only": "43.55893650",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1cc(O)c(O)c(O)c1)[C@@H](O)C2",
+          "npr1": 0.18443998871327247,
+          "npr2": 0.8885903562200582,
+          "radius_of_gyration_A": 3.812307137280832,
+          "rank": 4
+        },
+        {
+          "etkdg_seed_metadata_only": "2042795811",
+          "frozen_energy_kcal_mol_metadata_only": "52.53895481",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1cc(O)c(O)c(O)c1)[C@@H](O)C2",
+          "npr1": 0.18966756800736992,
+          "npr2": 0.9076327665665326,
+          "radius_of_gyration_A": 3.805408861413949,
+          "rank": 5
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP003",
+      "microstate_smiles_source": "Oc1cc(O)c2c(c1)O[C@H](c1cc(O)c(O)c(O)c1)[C@@H](O)C2",
+      "n_confs": 5,
+      "parent_inchikey": "XMOCLSLCDHWDHP-SWLSCSKDSA-N",
+      "parent_pubchem_cid": "65084",
+      "parent_smiles_canonical": "Oc1cc(O)c2c(c1)O[C@H](c1cc(O)c(O)c(O)c1)[C@@H](O)C2",
+      "parent_smiles_source": "C1[C@@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C(=C3)O)O)O)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP003__neutral.sdf",
+      "primary_sdf_sha256": "8a69801106be0c5202bf5e63f1602672137a0925dfed6a606edf158faad81ff3"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "795449485",
+          "frozen_energy_kcal_mol_metadata_only": "39.22365461",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1cc(O)c(O)c(O)c1)[C@H](O)C2",
+          "npr1": 0.1794443584315176,
+          "npr2": 0.8659192068065474,
+          "radius_of_gyration_A": 3.797536203117609,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "795449485",
+          "frozen_energy_kcal_mol_metadata_only": "39.47176993",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1cc(O)c(O)c(O)c1)[C@H](O)C2",
+          "npr1": 0.17658764693306295,
+          "npr2": 0.9315058561911389,
+          "radius_of_gyration_A": 3.804999862940553,
+          "rank": 2
+        },
+        {
+          "etkdg_seed_metadata_only": "795449485",
+          "frozen_energy_kcal_mol_metadata_only": "45.36745666",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1cc(O)c(O)c(O)c1)[C@H](O)C2",
+          "npr1": 0.37777416662398167,
+          "npr2": 0.8570676645143813,
+          "radius_of_gyration_A": 3.3948027111785777,
+          "rank": 3
+        },
+        {
+          "etkdg_seed_metadata_only": "795449485",
+          "frozen_energy_kcal_mol_metadata_only": "45.86157361",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1cc(O)c(O)c(O)c1)[C@H](O)C2",
+          "npr1": 0.18218018271716993,
+          "npr2": 0.8684310892610876,
+          "radius_of_gyration_A": 3.794463341803452,
+          "rank": 4
+        },
+        {
+          "etkdg_seed_metadata_only": "795449485",
+          "frozen_energy_kcal_mol_metadata_only": "50.53148880",
+          "heavy_atom_isomeric_smiles_readback": "Oc1cc(O)c2c(c1)O[C@H](c1cc(O)c(O)c(O)c1)[C@H](O)C2",
+          "npr1": 0.17449410338392723,
+          "npr2": 0.9173332669662511,
+          "radius_of_gyration_A": 3.8007579061874326,
+          "rank": 5
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP004",
+      "microstate_smiles_source": "Oc1cc(O)c2c(c1)O[C@H](c1cc(O)c(O)c(O)c1)[C@H](O)C2",
+      "n_confs": 5,
+      "parent_inchikey": "XMOCLSLCDHWDHP-IUODEOHRSA-N",
+      "parent_pubchem_cid": "72277",
+      "parent_smiles_canonical": "Oc1cc(O)c2c(c1)O[C@H](c1cc(O)c(O)c(O)c1)[C@H](O)C2",
+      "parent_smiles_source": "C1[C@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C(=C3)O)O)O)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP004__neutral.sdf",
+      "primary_sdf_sha256": "52d123d7c79f630e449ab76747f7622b89ce06bfa97b072db17021cf1fb98bbb"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "2110346645",
+          "frozen_energy_kcal_mol_metadata_only": "33.11103285",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1ccc(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.32795385588921977,
+          "npr2": 0.7881593029587545,
+          "radius_of_gyration_A": 4.479550471101511,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "2110346645",
+          "frozen_energy_kcal_mol_metadata_only": "33.33003568",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1ccc(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.3229963716611855,
+          "npr2": 0.7686816031149554,
+          "radius_of_gyration_A": 4.482635590026834,
+          "rank": 2
+        },
+        {
+          "etkdg_seed_metadata_only": "2110346645",
+          "frozen_energy_kcal_mol_metadata_only": "33.81841918",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1ccc(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.3231564195611999,
+          "npr2": 0.764377034230093,
+          "radius_of_gyration_A": 4.492415954171405,
+          "rank": 3
+        },
+        {
+          "etkdg_seed_metadata_only": "2110346645",
+          "frozen_energy_kcal_mol_metadata_only": "33.95396999",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1ccc(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.31390190541679797,
+          "npr2": 0.765201081008279,
+          "radius_of_gyration_A": 4.522606367745981,
+          "rank": 4
+        },
+        {
+          "etkdg_seed_metadata_only": "2110346645",
+          "frozen_energy_kcal_mol_metadata_only": "34.05509611",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1ccc(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.34271178814612185,
+          "npr2": 0.7524217103491668,
+          "radius_of_gyration_A": 4.517701764468927,
+          "rank": 5
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP005",
+      "microstate_smiles_source": "O=C(O[C@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1ccc(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+      "n_confs": 5,
+      "parent_inchikey": "LSHVYAFMTMFKBA-PZJWPPBQSA-N",
+      "parent_pubchem_cid": "5276454",
+      "parent_smiles_canonical": "O=C(O[C@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1ccc(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+      "parent_smiles_source": "C1[C@@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)OC(=O)C4=CC(=C(C(=C4)O)O)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP005__neutral.sdf",
+      "primary_sdf_sha256": "fefffd50ced5b2ad01272de753ca45ad70e07ce3d70868545624bc8d4157f7a0"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "1878663106",
+          "frozen_energy_kcal_mol_metadata_only": "30.68590964",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1ccc(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.5686058574404754,
+          "npr2": 0.6634573991256696,
+          "radius_of_gyration_A": 4.284420043270285,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "1878663106",
+          "frozen_energy_kcal_mol_metadata_only": "32.64900420",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1ccc(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.5734833098164274,
+          "npr2": 0.6576500790120376,
+          "radius_of_gyration_A": 4.286543758021954,
+          "rank": 2
+        },
+        {
+          "etkdg_seed_metadata_only": "1878663106",
+          "frozen_energy_kcal_mol_metadata_only": "34.67948439",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1ccc(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.5596533865904336,
+          "npr2": 0.6712592980737293,
+          "radius_of_gyration_A": 4.275119624484405,
+          "rank": 3
+        },
+        {
+          "etkdg_seed_metadata_only": "1878663106",
+          "frozen_energy_kcal_mol_metadata_only": "35.13203613",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1ccc(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.30726066277087166,
+          "npr2": 0.76320395548576,
+          "radius_of_gyration_A": 4.440092062887905,
+          "rank": 4
+        },
+        {
+          "etkdg_seed_metadata_only": "1878663106",
+          "frozen_energy_kcal_mol_metadata_only": "37.45488528",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1ccc(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.3129484863490081,
+          "npr2": 0.7613937374357027,
+          "radius_of_gyration_A": 4.454092830933269,
+          "rank": 5
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP006",
+      "microstate_smiles_source": "O=C(O[C@@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1ccc(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+      "n_confs": 5,
+      "parent_inchikey": "LSHVYAFMTMFKBA-TZIWHRDSSA-N",
+      "parent_pubchem_cid": "107905",
+      "parent_smiles_canonical": "O=C(O[C@@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1ccc(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+      "parent_smiles_source": "C1[C@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)OC(=O)C4=CC(=C(C(=C4)O)O)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP006__neutral.sdf",
+      "primary_sdf_sha256": "b5c5cada47e7f5fbe8c41c2d086db049776b9ad2a8d055052afb80d8a39231ac"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "1812755964",
+          "frozen_energy_kcal_mol_metadata_only": "30.91396111",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.3777206191835267,
+          "npr2": 0.7390276160635212,
+          "radius_of_gyration_A": 4.532341379627325,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "1812755964",
+          "frozen_energy_kcal_mol_metadata_only": "31.72503270",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.36120209647696816,
+          "npr2": 0.745157564626132,
+          "radius_of_gyration_A": 4.5187096332939225,
+          "rank": 2
+        },
+        {
+          "etkdg_seed_metadata_only": "1812755964",
+          "frozen_energy_kcal_mol_metadata_only": "31.90585330",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.36120617136008853,
+          "npr2": 0.7440227169127167,
+          "radius_of_gyration_A": 4.5209077113546305,
+          "rank": 3
+        },
+        {
+          "etkdg_seed_metadata_only": "1812755964",
+          "frozen_energy_kcal_mol_metadata_only": "32.29350786",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.3052975274126787,
+          "npr2": 0.8262396340851941,
+          "radius_of_gyration_A": 4.618586940682342,
+          "rank": 4
+        },
+        {
+          "etkdg_seed_metadata_only": "1812755964",
+          "frozen_energy_kcal_mol_metadata_only": "34.17871046",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.31306209916277966,
+          "npr2": 0.8108596847795074,
+          "radius_of_gyration_A": 4.612147649966291,
+          "rank": 5
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP007",
+      "microstate_smiles_source": "O=C(O[C@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+      "n_confs": 5,
+      "parent_inchikey": "WMBWREPUVVBILR-GHTZIAJQSA-N",
+      "parent_pubchem_cid": "5276890",
+      "parent_smiles_canonical": "O=C(O[C@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+      "parent_smiles_source": "C1[C@@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C(=C3)O)O)O)OC(=O)C4=CC(=C(C(=C4)O)O)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP007__neutral.sdf",
+      "primary_sdf_sha256": "520c660d9b1534ef7bd170de14d3d1d39836345853301c1f15bd2b6c518050e9"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "1253397186",
+          "frozen_energy_kcal_mol_metadata_only": "29.02809805",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.550317345957546,
+          "npr2": 0.6905692888808667,
+          "radius_of_gyration_A": 4.261314748410032,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "1253397186",
+          "frozen_energy_kcal_mol_metadata_only": "29.45573901",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.5664799416626254,
+          "npr2": 0.6852970700270493,
+          "radius_of_gyration_A": 4.2827263930053965,
+          "rank": 2
+        },
+        {
+          "etkdg_seed_metadata_only": "1253397186",
+          "frozen_energy_kcal_mol_metadata_only": "29.45573902",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.5664906163937735,
+          "npr2": 0.6852862682745746,
+          "radius_of_gyration_A": 4.282737260513756,
+          "rank": 3
+        },
+        {
+          "etkdg_seed_metadata_only": "1253397186",
+          "frozen_energy_kcal_mol_metadata_only": "34.55782150",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.32109328855489455,
+          "npr2": 0.7695645656582202,
+          "radius_of_gyration_A": 4.537033700494427,
+          "rank": 4
+        },
+        {
+          "etkdg_seed_metadata_only": "1253397186",
+          "frozen_energy_kcal_mol_metadata_only": "34.60361230",
+          "heavy_atom_isomeric_smiles_readback": "O=C(O[C@@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+          "npr1": 0.602160523702289,
+          "npr2": 0.6467205226196265,
+          "radius_of_gyration_A": 4.296850982276751,
+          "rank": 5
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP008",
+      "microstate_smiles_source": "O=C(O[C@@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+      "n_confs": 5,
+      "parent_inchikey": "WMBWREPUVVBILR-WIYYLYMNSA-N",
+      "parent_pubchem_cid": "65064",
+      "parent_smiles_canonical": "O=C(O[C@@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1",
+      "parent_smiles_source": "C1[C@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C(=C3)O)O)O)OC(=O)C4=CC(=C(C(=C4)O)O)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP008__neutral.sdf",
+      "primary_sdf_sha256": "dba49ec6073dd84178fab6a865d80f2022281709d48f755ff093d7ca796ddfd5"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "662731480",
+          "frozen_energy_kcal_mol_metadata_only": "43.53244942",
+          "heavy_atom_isomeric_smiles_readback": "O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12",
+          "npr1": 0.20534655238700045,
+          "npr2": 0.8284181899648998,
+          "radius_of_gyration_A": 3.717737769488756,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "662731480",
+          "frozen_energy_kcal_mol_metadata_only": "43.94369788",
+          "heavy_atom_isomeric_smiles_readback": "O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12",
+          "npr1": 0.1900085671255181,
+          "npr2": 0.8487248421527941,
+          "radius_of_gyration_A": 3.736527121370318,
+          "rank": 2
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP009",
+      "microstate_smiles_source": "O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12",
+      "n_confs": 2,
+      "parent_inchikey": "REFJWTPEDVJJIY-UHFFFAOYSA-N",
+      "parent_pubchem_cid": "5280343",
+      "parent_smiles_canonical": "O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12",
+      "parent_smiles_source": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP009__neutral.sdf",
+      "primary_sdf_sha256": "848087cf51eda1da1b16fb1a7906d5025861745d2dae72d252b3a9ec4ce4c76b"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "614737866",
+          "frozen_energy_kcal_mol_metadata_only": "46.36634835",
+          "heavy_atom_isomeric_smiles_readback": "O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)cc(O)c12",
+          "npr1": 0.19873234337084278,
+          "npr2": 0.8207274091898202,
+          "radius_of_gyration_A": 3.6146707725276657,
+          "rank": 1
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP010",
+      "microstate_smiles_source": "O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)cc(O)c12",
+      "n_confs": 1,
+      "parent_inchikey": "IYRMWMYZSQPJKC-UHFFFAOYSA-N",
+      "parent_pubchem_cid": "5280863",
+      "parent_smiles_canonical": "O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)cc(O)c12",
+      "parent_smiles_source": "C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP010__neutral.sdf",
+      "primary_sdf_sha256": "8ba5c6e1a062455732804a677b065cef3ea51a0f84c4593096afc35febe76c40"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "1667490706",
+          "frozen_energy_kcal_mol_metadata_only": "0.21403384",
+          "heavy_atom_isomeric_smiles_readback": "O=c1c(O)c(-c2cc(O)c([O-])c(O)c2)oc2cc(O)cc(O)c12",
+          "npr1": 0.2039950690723943,
+          "npr2": 0.8454218942719218,
+          "radius_of_gyration_A": 3.820063016366035,
+          "rank": 1
+        }
+      ],
+      "formal_charge": -1,
+      "guest_id": "PP011",
+      "microstate_smiles_source": "O=c1c(O)c(-c2cc(O)c([O-])c(O)c2)oc2cc(O)cc(O)c12",
+      "n_confs": 1,
+      "parent_inchikey": "IKMDFBPHZNJCSN-UHFFFAOYSA-N",
+      "parent_pubchem_cid": "5281672",
+      "parent_smiles_canonical": "O=c1c(O)c(-c2cc(O)c(O)c(O)c2)oc2cc(O)cc(O)c12",
+      "parent_smiles_source": "C1=C(C=C(C(=C1O)O)O)C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O",
+      "primary_microstate_id": "anion_m1_4prime",
+      "primary_sdf": "inputs/structures/PP011__anion_m1_4prime.sdf",
+      "primary_sdf_sha256": "9312144e4dec80f157a4a9f598226984331898cfeee1c15e1ec663d89fed5beb"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "2092093011",
+          "frozen_energy_kcal_mol_metadata_only": "50.19525381",
+          "heavy_atom_isomeric_smiles_readback": "O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)ccc12",
+          "npr1": 0.21473323851146775,
+          "npr2": 0.8213862929287684,
+          "radius_of_gyration_A": 3.636292557113809,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "2092093011",
+          "frozen_energy_kcal_mol_metadata_only": "50.69141406",
+          "heavy_atom_isomeric_smiles_readback": "O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)ccc12",
+          "npr1": 0.19380627536560385,
+          "npr2": 0.8493493314718349,
+          "radius_of_gyration_A": 3.658267714414695,
+          "rank": 2
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP012",
+      "microstate_smiles_source": "O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)ccc12",
+      "n_confs": 2,
+      "parent_inchikey": "XHEFDIBZLJXQHF-UHFFFAOYSA-N",
+      "parent_pubchem_cid": "5281614",
+      "parent_smiles_canonical": "O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)ccc12",
+      "parent_smiles_source": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(O2)C=C(C=C3)O)O)O)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP012__neutral.sdf",
+      "primary_sdf_sha256": "3e6380e262cac76807e49cb993570a6afc88406aa978d090c96fb205ad2dc28a"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "694188692",
+          "frozen_energy_kcal_mol_metadata_only": "18.17676702",
+          "heavy_atom_isomeric_smiles_readback": "O=c1cc(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12",
+          "npr1": 0.17541628082691463,
+          "npr2": 0.8554095335562009,
+          "radius_of_gyration_A": 3.7589578460476853,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "694188692",
+          "frozen_energy_kcal_mol_metadata_only": "18.45259950",
+          "heavy_atom_isomeric_smiles_readback": "O=c1cc(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12",
+          "npr1": 0.1635783337871352,
+          "npr2": 0.8689963827942084,
+          "radius_of_gyration_A": 3.7879465849805625,
+          "rank": 2
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP013",
+      "microstate_smiles_source": "O=c1cc(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12",
+      "n_confs": 2,
+      "parent_inchikey": "IQPNAANSBPBGFQ-UHFFFAOYSA-N",
+      "parent_pubchem_cid": "5280445",
+      "parent_smiles_canonical": "O=c1cc(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12",
+      "parent_smiles_source": "C1=CC(=C(C=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP013__neutral.sdf",
+      "primary_sdf_sha256": "d4bc551bd49dad8cd7d9fcd7ffa88866acb223398ee28fbca7530072043d5531"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "2010289095",
+          "frozen_energy_kcal_mol_metadata_only": "21.88724804",
+          "heavy_atom_isomeric_smiles_readback": "O=c1cc(-c2ccc(O)cc2)oc2cc(O)cc(O)c12",
+          "npr1": 0.1674773522254102,
+          "npr2": 0.8509802028114745,
+          "radius_of_gyration_A": 3.6566741549305317,
+          "rank": 1
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP014",
+      "microstate_smiles_source": "O=c1cc(-c2ccc(O)cc2)oc2cc(O)cc(O)c12",
+      "n_confs": 1,
+      "parent_inchikey": "KZNIFHPLKGYRTM-UHFFFAOYSA-N",
+      "parent_pubchem_cid": "5280443",
+      "parent_smiles_canonical": "O=c1cc(-c2ccc(O)cc2)oc2cc(O)cc(O)c12",
+      "parent_smiles_source": "C1=CC(=CC=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP014__neutral.sdf",
+      "primary_sdf_sha256": "44934b104ce57da2ea5e3cf16333bf7e4a82722143e60d26d383ff06d0ed9eb9"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "35124741",
+          "frozen_energy_kcal_mol_metadata_only": "23.59241694",
+          "heavy_atom_isomeric_smiles_readback": "O=c1cc(-c2ccccc2)oc2cc([O-])c(O)c(O)c12",
+          "npr1": 0.18330561927879763,
+          "npr2": 0.8336323347303369,
+          "radius_of_gyration_A": 3.4986683524832483,
+          "rank": 1
+        }
+      ],
+      "formal_charge": -1,
+      "guest_id": "PP015",
+      "microstate_smiles_source": "O=c1cc(-c2ccccc2)oc2cc([O-])c(O)c(O)c12",
+      "n_confs": 1,
+      "parent_inchikey": "FXNFHKRTJBSTCS-UHFFFAOYSA-N",
+      "parent_pubchem_cid": "5281605",
+      "parent_smiles_canonical": "O=c1cc(-c2ccccc2)oc2cc(O)c(O)c(O)c12",
+      "parent_smiles_source": "C1=CC=C(C=C1)C2=CC(=O)C3=C(O2)C=C(C(=C3O)O)O",
+      "primary_microstate_id": "anion_m1_7",
+      "primary_sdf": "inputs/structures/PP015__anion_m1_7.sdf",
+      "primary_sdf_sha256": "95bb6e63f5ce4d62ded44355d1b53813afb0bc6d2136a06a34a33053427dec42"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "360300383",
+          "frozen_energy_kcal_mol_metadata_only": "44.81236190",
+          "heavy_atom_isomeric_smiles_readback": "O=c1cc(-c2ccccc2)oc2cc(O)cc(O)c12",
+          "npr1": 0.2109222974761768,
+          "npr2": 0.8102730665513073,
+          "radius_of_gyration_A": 3.3797075877514184,
+          "rank": 1
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP016",
+      "microstate_smiles_source": "O=c1cc(-c2ccccc2)oc2cc(O)cc(O)c12",
+      "n_confs": 1,
+      "parent_inchikey": "RTIXKCRFFJGDFG-UHFFFAOYSA-N",
+      "parent_pubchem_cid": "5281607",
+      "parent_smiles_canonical": "O=c1cc(-c2ccccc2)oc2cc(O)cc(O)c12",
+      "parent_smiles_source": "C1=CC=C(C=C1)C2=CC(=O)C3=C(C=C(C=C3O2)O)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP016__neutral.sdf",
+      "primary_sdf_sha256": "66788d8e10ec5827d756844495ca98763bb7f4e90b54f5ee40a50794db65f175"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "421867814",
+          "frozen_energy_kcal_mol_metadata_only": "22.56048796",
+          "heavy_atom_isomeric_smiles_readback": "O=C1C[C@@H](c2ccc(O)cc2)Oc2cc(O)cc(O)c21",
+          "npr1": 0.17090510137454823,
+          "npr2": 0.8645218570959653,
+          "radius_of_gyration_A": 3.6454625107746117,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "421867814",
+          "frozen_energy_kcal_mol_metadata_only": "23.42365657",
+          "heavy_atom_isomeric_smiles_readback": "O=C1C[C@@H](c2ccc(O)cc2)Oc2cc(O)cc(O)c21",
+          "npr1": 0.17013761082621984,
+          "npr2": 0.8668140138876292,
+          "radius_of_gyration_A": 3.6468567879456875,
+          "rank": 2
+        },
+        {
+          "etkdg_seed_metadata_only": "421867814",
+          "frozen_energy_kcal_mol_metadata_only": "23.94837736",
+          "heavy_atom_isomeric_smiles_readback": "O=C1C[C@@H](c2ccc(O)cc2)Oc2cc(O)cc(O)c21",
+          "npr1": 0.17582432401862189,
+          "npr2": 0.843863675209642,
+          "radius_of_gyration_A": 3.6420943498405594,
+          "rank": 3
+        },
+        {
+          "etkdg_seed_metadata_only": "421867814",
+          "frozen_energy_kcal_mol_metadata_only": "25.09348116",
+          "heavy_atom_isomeric_smiles_readback": "O=C1C[C@@H](c2ccc(O)cc2)Oc2cc(O)cc(O)c21",
+          "npr1": 0.3979602484032399,
+          "npr2": 0.8821870769989,
+          "radius_of_gyration_A": 3.1637971401317904,
+          "rank": 4
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP017",
+      "microstate_smiles_source": "O=C1C[C@@H](c2ccc(O)cc2)Oc2cc(O)cc(O)c21",
+      "n_confs": 4,
+      "parent_inchikey": "FTVWIRXFELQLPI-ZDUSSCGKSA-N",
+      "parent_pubchem_cid": "439246",
+      "parent_smiles_canonical": "O=C1C[C@@H](c2ccc(O)cc2)Oc2cc(O)cc(O)c21",
+      "parent_smiles_source": "C1[C@H](OC2=CC(=CC(=C2C1=O)O)O)C3=CC=C(C=C3)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP017__neutral.sdf",
+      "primary_sdf_sha256": "ea273a3ff6ded58567f06270b7487b85d0ff38bc85b26b455c7900447ac5265c"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "1429239069",
+          "frozen_energy_kcal_mol_metadata_only": "34.59710647",
+          "heavy_atom_isomeric_smiles_readback": "COc1ccc([C@@H]2CC(=O)c3c(O)cc(O)cc3O2)cc1O",
+          "npr1": 0.15706379917711832,
+          "npr2": 0.903872295183266,
+          "radius_of_gyration_A": 3.9509695491782018,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "1429239069",
+          "frozen_energy_kcal_mol_metadata_only": "35.48904106",
+          "heavy_atom_isomeric_smiles_readback": "COc1ccc([C@@H]2CC(=O)c3c(O)cc(O)cc3O2)cc1O",
+          "npr1": 0.1568164762365343,
+          "npr2": 0.9083870396505189,
+          "radius_of_gyration_A": 3.952091933108398,
+          "rank": 2
+        },
+        {
+          "etkdg_seed_metadata_only": "1429239069",
+          "frozen_energy_kcal_mol_metadata_only": "35.48904107",
+          "heavy_atom_isomeric_smiles_readback": "COc1ccc([C@@H]2CC(=O)c3c(O)cc(O)cc3O2)cc1O",
+          "npr1": 0.15681758625603956,
+          "npr2": 0.9083858628605863,
+          "radius_of_gyration_A": 3.9521006151611715,
+          "rank": 3
+        },
+        {
+          "etkdg_seed_metadata_only": "1429239069",
+          "frozen_energy_kcal_mol_metadata_only": "35.87711857",
+          "heavy_atom_isomeric_smiles_readback": "COc1ccc([C@@H]2CC(=O)c3c(O)cc(O)cc3O2)cc1O",
+          "npr1": 0.15814777609867528,
+          "npr2": 0.9074508812841938,
+          "radius_of_gyration_A": 3.927675287808579,
+          "rank": 4
+        },
+        {
+          "etkdg_seed_metadata_only": "1429239069",
+          "frozen_energy_kcal_mol_metadata_only": "36.47801902",
+          "heavy_atom_isomeric_smiles_readback": "COc1ccc([C@@H]2CC(=O)c3c(O)cc(O)cc3O2)cc1O",
+          "npr1": 0.36750942092682903,
+          "npr2": 0.8957773075581116,
+          "radius_of_gyration_A": 3.384630044142853,
+          "rank": 5
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP018",
+      "microstate_smiles_source": "COc1ccc([C@@H]2CC(=O)c3c(O)cc(O)cc3O2)cc1O",
+      "n_confs": 5,
+      "parent_inchikey": "AIONOLUJZLIMTK-AWEZNQCLSA-N",
+      "parent_pubchem_cid": "72281",
+      "parent_smiles_canonical": "COc1ccc([C@@H]2CC(=O)c3c(O)cc(O)cc3O2)cc1O",
+      "parent_smiles_source": "COC1=C(C=C(C=C1)[C@@H]2CC(=O)C3=C(C=C(C=C3O2)O)O)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP018__neutral.sdf",
+      "primary_sdf_sha256": "caad52e7b3af16bb7cf17b59ac04e3d4f2bcf91f9c74def863816d2502938f2c"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "2098177950",
+          "frozen_energy_kcal_mol_metadata_only": "19.96749222",
+          "heavy_atom_isomeric_smiles_readback": "O=C1C[C@@H](c2ccc(O)c(O)c2)Oc2cc(O)cc(O)c21",
+          "npr1": 0.16689315995383522,
+          "npr2": 0.8905889892932498,
+          "radius_of_gyration_A": 3.7834618497353936,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "2098177950",
+          "frozen_energy_kcal_mol_metadata_only": "20.28086317",
+          "heavy_atom_isomeric_smiles_readback": "O=C1C[C@@H](c2ccc(O)c(O)c2)Oc2cc(O)cc(O)c21",
+          "npr1": 0.17726703539348723,
+          "npr2": 0.8800124047033426,
+          "radius_of_gyration_A": 3.74818296099604,
+          "rank": 2
+        },
+        {
+          "etkdg_seed_metadata_only": "2098177950",
+          "frozen_energy_kcal_mol_metadata_only": "22.16121250",
+          "heavy_atom_isomeric_smiles_readback": "O=C1C[C@@H](c2ccc(O)c(O)c2)Oc2cc(O)cc(O)c21",
+          "npr1": 0.3805543617251886,
+          "npr2": 0.8658988415506869,
+          "radius_of_gyration_A": 3.2647202632167214,
+          "rank": 3
+        },
+        {
+          "etkdg_seed_metadata_only": "2098177950",
+          "frozen_energy_kcal_mol_metadata_only": "22.86838335",
+          "heavy_atom_isomeric_smiles_readback": "O=C1C[C@@H](c2ccc(O)c(O)c2)Oc2cc(O)cc(O)c21",
+          "npr1": 0.18041142276951633,
+          "npr2": 0.8574040567517192,
+          "radius_of_gyration_A": 3.7560077132977314,
+          "rank": 4
+        },
+        {
+          "etkdg_seed_metadata_only": "2098177950",
+          "frozen_energy_kcal_mol_metadata_only": "23.13880656",
+          "heavy_atom_isomeric_smiles_readback": "O=C1C[C@@H](c2ccc(O)c(O)c2)Oc2cc(O)cc(O)c21",
+          "npr1": 0.3886697145962919,
+          "npr2": 0.9029547378536075,
+          "radius_of_gyration_A": 3.2468177574060175,
+          "rank": 5
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP019",
+      "microstate_smiles_source": "O=C1C[C@@H](c2ccc(O)c(O)c2)Oc2cc(O)cc(O)c21",
+      "n_confs": 5,
+      "parent_inchikey": "SBHXYTNGIZCORC-ZDUSSCGKSA-N",
+      "parent_pubchem_cid": "440735",
+      "parent_smiles_canonical": "O=C1C[C@@H](c2ccc(O)c(O)c2)Oc2cc(O)cc(O)c21",
+      "parent_smiles_source": "C1[C@H](OC2=CC(=CC(=C2C1=O)O)O)C3=CC(=C(C=C3)O)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP019__neutral.sdf",
+      "primary_sdf_sha256": "3dd7f9303e86b55c89253bff5bfbba6c711e86a344638444316c8e24fc45e101"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "1223974450",
+          "frozen_energy_kcal_mol_metadata_only": "53.09326050",
+          "heavy_atom_isomeric_smiles_readback": "O=C1c2c(O)cc([O-])cc2O[C@H](c2ccc(O)c(O)c2)[C@H]1O",
+          "npr1": 0.20703636496668154,
+          "npr2": 0.8335225361612938,
+          "radius_of_gyration_A": 3.707682015999119,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "1223974450",
+          "frozen_energy_kcal_mol_metadata_only": "53.96253004",
+          "heavy_atom_isomeric_smiles_readback": "O=C1c2c(O)cc([O-])cc2O[C@H](c2ccc(O)c(O)c2)[C@H]1O",
+          "npr1": 0.2152569382555194,
+          "npr2": 0.8008059809473004,
+          "radius_of_gyration_A": 3.7102010029091095,
+          "rank": 2
+        },
+        {
+          "etkdg_seed_metadata_only": "1223974450",
+          "frozen_energy_kcal_mol_metadata_only": "54.05418388",
+          "heavy_atom_isomeric_smiles_readback": "O=C1c2c(O)cc([O-])cc2O[C@H](c2ccc(O)c(O)c2)[C@H]1O",
+          "npr1": 0.18710597522378455,
+          "npr2": 0.8558822983178369,
+          "radius_of_gyration_A": 3.743397219068302,
+          "rank": 3
+        },
+        {
+          "etkdg_seed_metadata_only": "1223974450",
+          "frozen_energy_kcal_mol_metadata_only": "55.39392080",
+          "heavy_atom_isomeric_smiles_readback": "O=C1c2c(O)cc([O-])cc2O[C@H](c2ccc(O)c(O)c2)[C@H]1O",
+          "npr1": 0.19465999826496466,
+          "npr2": 0.8295937932285907,
+          "radius_of_gyration_A": 3.734764815481611,
+          "rank": 4
+        },
+        {
+          "etkdg_seed_metadata_only": "1223974450",
+          "frozen_energy_kcal_mol_metadata_only": "59.75234904",
+          "heavy_atom_isomeric_smiles_readback": "O=C1c2c(O)cc([O-])cc2O[C@H](c2ccc(O)c(O)c2)[C@H]1O",
+          "npr1": 0.3534411065029432,
+          "npr2": 0.8899343785098082,
+          "radius_of_gyration_A": 3.367675891389838,
+          "rank": 5
+        }
+      ],
+      "formal_charge": -1,
+      "guest_id": "PP020",
+      "microstate_smiles_source": "O=C1c2c(O)cc([O-])cc2O[C@H](c2ccc(O)c(O)c2)[C@H]1O",
+      "n_confs": 5,
+      "parent_inchikey": "CXQWRCVTCMQVQX-LSDHHAIUSA-N",
+      "parent_pubchem_cid": "439533",
+      "parent_smiles_canonical": "O=C1c2c(O)cc(O)cc2O[C@H](c2ccc(O)c(O)c2)[C@H]1O",
+      "parent_smiles_source": "C1=CC(=C(C=C1[C@@H]2[C@H](C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O",
+      "primary_microstate_id": "anion_m1_7",
+      "primary_sdf": "inputs/structures/PP020__anion_m1_7.sdf",
+      "primary_sdf_sha256": "dcf26f394fcb7419914ff199671d444a963d0f3a9f542c98ac51ec2a8db34414"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "1380689737",
+          "frozen_energy_kcal_mol_metadata_only": "13.43245314",
+          "heavy_atom_isomeric_smiles_readback": "O=C([O-])c1cc(O)c(O)c(O)c1",
+          "npr1": 0.28546904762987574,
+          "npr2": 0.7145309525172614,
+          "radius_of_gyration_A": 2.495319079794947,
+          "rank": 1
+        }
+      ],
+      "formal_charge": -1,
+      "guest_id": "PP021",
+      "microstate_smiles_source": "O=C([O-])c1cc(O)c(O)c(O)c1",
+      "n_confs": 1,
+      "parent_inchikey": "LNTHITQWFMADLM-UHFFFAOYSA-N",
+      "parent_pubchem_cid": "370",
+      "parent_smiles_canonical": "O=C(O)c1cc(O)c(O)c(O)c1",
+      "parent_smiles_source": "C1=C(C=C(C(=C1O)O)O)C(=O)O",
+      "primary_microstate_id": "anion_m1_carboxylate",
+      "primary_sdf": "inputs/structures/PP021__anion_m1_carboxylate.sdf",
+      "primary_sdf_sha256": "45ba0c20e10f71c365f559fe1ced5792f4c797efee22fd8589de2afaf467e248"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "795896462",
+          "frozen_energy_kcal_mol_metadata_only": "-2.93048812",
+          "heavy_atom_isomeric_smiles_readback": "O=C([O-])/C=C/c1ccc(O)c(O)c1",
+          "npr1": 0.10583351546558863,
+          "npr2": 0.9051248672887312,
+          "radius_of_gyration_A": 3.163920414910912,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "795896462",
+          "frozen_energy_kcal_mol_metadata_only": "3.73925100",
+          "heavy_atom_isomeric_smiles_readback": "O=C([O-])/C=C/c1ccc(O)c(O)c1",
+          "npr1": 0.11835460696391353,
+          "npr2": 0.8926015380674022,
+          "radius_of_gyration_A": 3.1303234830038162,
+          "rank": 2
+        }
+      ],
+      "formal_charge": -1,
+      "guest_id": "PP022",
+      "microstate_smiles_source": "O=C([O-])/C=C/c1ccc(O)c(O)c1",
+      "n_confs": 2,
+      "parent_inchikey": "QAIPRVGONGVQAS-DUXPYHPUSA-N",
+      "parent_pubchem_cid": "689043",
+      "parent_smiles_canonical": "O=C(O)/C=C/c1ccc(O)c(O)c1",
+      "parent_smiles_source": "C1=CC(=C(C=C1/C=C/C(=O)O)O)O",
+      "primary_microstate_id": "anion_m1_carboxylate",
+      "primary_sdf": "inputs/structures/PP022__anion_m1_carboxylate.sdf",
+      "primary_sdf_sha256": "9fd03714bae80fc80df53736d3b10c14b57a166b145c76f041c853aca6083df4"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "554427177",
+          "frozen_energy_kcal_mol_metadata_only": "8.85225849",
+          "heavy_atom_isomeric_smiles_readback": "COc1cc(/C=C/C(=O)[O-])ccc1O",
+          "npr1": 0.16629691156130721,
+          "npr2": 0.8451684228884082,
+          "radius_of_gyration_A": 3.178930316814308,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "554427177",
+          "frozen_energy_kcal_mol_metadata_only": "9.45597911",
+          "heavy_atom_isomeric_smiles_readback": "COc1cc(/C=C/C(=O)[O-])ccc1O",
+          "npr1": 0.14529575145882304,
+          "npr2": 0.8667214525605863,
+          "radius_of_gyration_A": 3.2411009482452946,
+          "rank": 2
+        }
+      ],
+      "formal_charge": -1,
+      "guest_id": "PP023",
+      "microstate_smiles_source": "COc1cc(/C=C/C(=O)[O-])ccc1O",
+      "n_confs": 2,
+      "parent_inchikey": "KSEBMYQBYZTDHS-HWKANZROSA-N",
+      "parent_pubchem_cid": "445858",
+      "parent_smiles_canonical": "COc1cc(/C=C/C(=O)O)ccc1O",
+      "parent_smiles_source": "COC1=C(C=CC(=C1)/C=C/C(=O)O)O",
+      "primary_microstate_id": "anion_m1_carboxylate",
+      "primary_sdf": "inputs/structures/PP023__anion_m1_carboxylate.sdf",
+      "primary_sdf_sha256": "dd58f8fef8c8666f0cf8b6c432e57e4e343982d920e5fa6dff7badcd9b72d7e1"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "1053808222",
+          "frozen_energy_kcal_mol_metadata_only": "-1.62546418",
+          "heavy_atom_isomeric_smiles_readback": "O=C([O-])/C=C/c1ccc(O)cc1",
+          "npr1": 0.08027768686362902,
+          "npr2": 0.9293585140773,
+          "radius_of_gyration_A": 3.072528353494071,
+          "rank": 1
+        }
+      ],
+      "formal_charge": -1,
+      "guest_id": "PP024",
+      "microstate_smiles_source": "O=C([O-])/C=C/c1ccc(O)cc1",
+      "n_confs": 1,
+      "parent_inchikey": "NGSWKAQJJWESNS-ZZXKWVIFSA-N",
+      "parent_pubchem_cid": "637542",
+      "parent_smiles_canonical": "O=C(O)/C=C/c1ccc(O)cc1",
+      "parent_smiles_source": "C1=CC(=CC=C1/C=C/C(=O)O)O",
+      "primary_microstate_id": "anion_m1_carboxylate",
+      "primary_sdf": "inputs/structures/PP024__anion_m1_carboxylate.sdf",
+      "primary_sdf_sha256": "21acdd2f38d6f6d9cb5c0d65dabda5a4e79ae2d13b74c3c9f60ed68044e54247"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "1286701465",
+          "frozen_energy_kcal_mol_metadata_only": "47.69699207",
+          "heavy_atom_isomeric_smiles_readback": "COc1cc(C(=O)[O-])cc(OC)c1O",
+          "npr1": 0.43859378506714797,
+          "npr2": 0.5614062150745284,
+          "radius_of_gyration_A": 2.6954905240536,
+          "rank": 1
+        }
+      ],
+      "formal_charge": -1,
+      "guest_id": "PP025",
+      "microstate_smiles_source": "COc1cc(C(=O)[O-])cc(OC)c1O",
+      "n_confs": 1,
+      "parent_inchikey": "JMSVCTWVEWCHDZ-UHFFFAOYSA-N",
+      "parent_pubchem_cid": "10742",
+      "parent_smiles_canonical": "COc1cc(C(=O)O)cc(OC)c1O",
+      "parent_smiles_source": "COC1=CC(=CC(=C1O)OC)C(=O)O",
+      "primary_microstate_id": "anion_m1_carboxylate",
+      "primary_sdf": "inputs/structures/PP025__anion_m1_carboxylate.sdf",
+      "primary_sdf_sha256": "1c0904ec14fcbe1de3da3eaa51863978c03287eb1adf961080eaea4f1c6c2f84"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "1166086005",
+          "frozen_energy_kcal_mol_metadata_only": "5.67210388",
+          "heavy_atom_isomeric_smiles_readback": "Oc1ccc(/C=C/c2cc(O)cc(O)c2)cc1",
+          "npr1": 0.09980168535869324,
+          "npr2": 0.9024973182117595,
+          "radius_of_gyration_A": 3.916769334641142,
+          "rank": 1
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP026",
+      "microstate_smiles_source": "Oc1ccc(/C=C/c2cc(O)cc(O)c2)cc1",
+      "n_confs": 1,
+      "parent_inchikey": "LUKBXSAWLPMMSZ-OWOJBTEDSA-N",
+      "parent_pubchem_cid": "445154",
+      "parent_smiles_canonical": "Oc1ccc(/C=C/c2cc(O)cc(O)c2)cc1",
+      "parent_smiles_source": "C1=CC(=CC=C1/C=C/C2=CC(=CC(=C2)O)O)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP026__neutral.sdf",
+      "primary_sdf_sha256": "a31ed17e2fb2cde8ec2b6cdd43fa3d0150b4c08d409eb7fc41462df4f9d1fdec"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "1712385619",
+          "frozen_energy_kcal_mol_metadata_only": "31.44453266",
+          "heavy_atom_isomeric_smiles_readback": "COc1cc(/C=C/c2ccc(O)cc2)cc(OC)c1",
+          "npr1": 0.13968077691253605,
+          "npr2": 0.8624818773276464,
+          "radius_of_gyration_A": 4.1218599280689485,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "1712385619",
+          "frozen_energy_kcal_mol_metadata_only": "31.49363772",
+          "heavy_atom_isomeric_smiles_readback": "COc1cc(/C=C/c2ccc(O)cc2)cc(OC)c1",
+          "npr1": 0.13585068703347472,
+          "npr2": 0.8665503197120958,
+          "radius_of_gyration_A": 4.116047126925783,
+          "rank": 2
+        },
+        {
+          "etkdg_seed_metadata_only": "1712385619",
+          "frozen_energy_kcal_mol_metadata_only": "31.92790861",
+          "heavy_atom_isomeric_smiles_readback": "COc1cc(/C=C/c2ccc(O)cc2)cc(OC)c1",
+          "npr1": 0.11892734238988953,
+          "npr2": 0.8830893062957818,
+          "radius_of_gyration_A": 4.167765645413935,
+          "rank": 3
+        },
+        {
+          "etkdg_seed_metadata_only": "1712385619",
+          "frozen_energy_kcal_mol_metadata_only": "32.04721172",
+          "heavy_atom_isomeric_smiles_readback": "COc1cc(/C=C/c2ccc(O)cc2)cc(OC)c1",
+          "npr1": 0.15795479950247673,
+          "npr2": 0.8449873201438908,
+          "radius_of_gyration_A": 4.069309211902509,
+          "rank": 4
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP027",
+      "microstate_smiles_source": "COc1cc(/C=C/c2ccc(O)cc2)cc(OC)c1",
+      "n_confs": 4,
+      "parent_inchikey": "VLEUZFDZJKSGMX-ONEGZZNKSA-N",
+      "parent_pubchem_cid": "5281727",
+      "parent_smiles_canonical": "COc1cc(/C=C/c2ccc(O)cc2)cc(OC)c1",
+      "parent_smiles_source": "COC1=CC(=CC(=C1)/C=C/C2=CC=C(C=C2)O)OC",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP027__neutral.sdf",
+      "primary_sdf_sha256": "715364ea75f10138bd8139248aadc517ea0fa16dc6ec981e9f8de8d37e1791e7"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "1267558280",
+          "frozen_energy_kcal_mol_metadata_only": "78.84885600",
+          "heavy_atom_isomeric_smiles_readback": "O=C(/C=C/c1ccc(O)c(O)c1)O[C@@H]1C[C@](O)(C(=O)[O-])C[C@@H](O)[C@H]1O",
+          "npr1": 0.20677017247089324,
+          "npr2": 0.9030258012799061,
+          "radius_of_gyration_A": 4.092903259156404,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "1267558280",
+          "frozen_energy_kcal_mol_metadata_only": "79.67744593",
+          "heavy_atom_isomeric_smiles_readback": "O=C(/C=C/c1ccc(O)c(O)c1)O[C@@H]1C[C@](O)(C(=O)[O-])C[C@@H](O)[C@H]1O",
+          "npr1": 0.1099372928281873,
+          "npr2": 0.9623058356053787,
+          "radius_of_gyration_A": 4.851017263721564,
+          "rank": 2
+        },
+        {
+          "etkdg_seed_metadata_only": "1267558280",
+          "frozen_energy_kcal_mol_metadata_only": "81.50894941",
+          "heavy_atom_isomeric_smiles_readback": "O=C(/C=C/c1ccc(O)c(O)c1)O[C@@H]1C[C@](O)(C(=O)[O-])C[C@@H](O)[C@H]1O",
+          "npr1": 0.19190452212237658,
+          "npr2": 0.9218033535308648,
+          "radius_of_gyration_A": 4.282827244950835,
+          "rank": 3
+        },
+        {
+          "etkdg_seed_metadata_only": "1267558280",
+          "frozen_energy_kcal_mol_metadata_only": "86.51247695",
+          "heavy_atom_isomeric_smiles_readback": "O=C(/C=C/c1ccc(O)c(O)c1)O[C@@H]1C[C@](O)(C(=O)[O-])C[C@@H](O)[C@H]1O",
+          "npr1": 0.1384432346491908,
+          "npr2": 0.9621579596907962,
+          "radius_of_gyration_A": 4.633036247698627,
+          "rank": 4
+        },
+        {
+          "etkdg_seed_metadata_only": "1267558280",
+          "frozen_energy_kcal_mol_metadata_only": "87.51524137",
+          "heavy_atom_isomeric_smiles_readback": "O=C(/C=C/c1ccc(O)c(O)c1)O[C@@H]1C[C@](O)(C(=O)[O-])C[C@@H](O)[C@H]1O",
+          "npr1": 0.12587399437091107,
+          "npr2": 0.93439208142505,
+          "radius_of_gyration_A": 4.791319345372776,
+          "rank": 5
+        }
+      ],
+      "formal_charge": -1,
+      "guest_id": "PP028",
+      "microstate_smiles_source": "O=C(/C=C/c1ccc(O)c(O)c1)O[C@@H]1C[C@](O)(C(=O)[O-])C[C@@H](O)[C@H]1O",
+      "n_confs": 5,
+      "parent_inchikey": "CWVRJTMFETXNAD-JUHZACGLSA-N",
+      "parent_pubchem_cid": "1794427",
+      "parent_smiles_canonical": "O=C(/C=C/c1ccc(O)c(O)c1)O[C@@H]1C[C@](O)(C(=O)O)C[C@@H](O)[C@H]1O",
+      "parent_smiles_source": "C1[C@H]([C@H]([C@@H](C[C@@]1(C(=O)O)O)OC(=O)/C=C/C2=CC(=C(C=C2)O)O)O)O",
+      "primary_microstate_id": "anion_m1_carboxylate",
+      "primary_sdf": "inputs/structures/PP028__anion_m1_carboxylate.sdf",
+      "primary_sdf_sha256": "f8000a9bbf24110fde74f59bdc4a0608716e6a5d45b9a0f6ff575bbaf8d01c2f"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "169660685",
+          "frozen_energy_kcal_mol_metadata_only": "59.62460309",
+          "heavy_atom_isomeric_smiles_readback": "O=c1oc2c(O)c(O)cc3c(=O)oc4c(O)c(O)cc1c4c23",
+          "npr1": 0.34063588394682176,
+          "npr2": 0.659364116148517,
+          "radius_of_gyration_A": 3.2257892051753756,
+          "rank": 1
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP029",
+      "microstate_smiles_source": "O=c1oc2c(O)c(O)cc3c(=O)oc4c(O)c(O)cc1c4c23",
+      "n_confs": 1,
+      "parent_inchikey": "AFSDNFLWKVMVRB-UHFFFAOYSA-N",
+      "parent_pubchem_cid": "5281855",
+      "parent_smiles_canonical": "O=c1oc2c(O)c(O)cc3c(=O)oc4c(O)c(O)cc1c4c23",
+      "parent_smiles_source": "C1=C2C3=C(C(=C1O)O)OC(=O)C4=CC(=C(C(=C43)OC2=O)O)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP029__neutral.sdf",
+      "primary_sdf_sha256": "2d86e46ce4432316b4962683b0129937464a1e7b7a6655b15c1a02747cb93604"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "1564438771",
+          "frozen_energy_kcal_mol_metadata_only": "33.78818919",
+          "heavy_atom_isomeric_smiles_readback": "COc1cc(/C=C/C(=O)/C=C(O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+          "npr1": 0.05639277929493185,
+          "npr2": 0.9744446237005715,
+          "radius_of_gyration_A": 6.15593164346482,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "1564438771",
+          "frozen_energy_kcal_mol_metadata_only": "42.41473250",
+          "heavy_atom_isomeric_smiles_readback": "COc1cc(/C=C/C(=O)/C=C(O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+          "npr1": 0.0777226765185391,
+          "npr2": 0.9535006401838813,
+          "radius_of_gyration_A": 5.780396978800037,
+          "rank": 2
+        },
+        {
+          "etkdg_seed_metadata_only": "1564438771",
+          "frozen_energy_kcal_mol_metadata_only": "42.67620277",
+          "heavy_atom_isomeric_smiles_readback": "COc1cc(/C=C/C(=O)/C=C(O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+          "npr1": 0.07477282733481135,
+          "npr2": 0.9534140518294654,
+          "radius_of_gyration_A": 6.014344794184422,
+          "rank": 3
+        },
+        {
+          "etkdg_seed_metadata_only": "1564438771",
+          "frozen_energy_kcal_mol_metadata_only": "46.38172877",
+          "heavy_atom_isomeric_smiles_readback": "COc1cc(/C=C/C(=O)/C=C(O)\\C=C\\c2ccc(O)c(OC)c2)ccc1O",
+          "npr1": 0.0835339291237599,
+          "npr2": 0.936413882331151,
+          "radius_of_gyration_A": 5.693409826384648,
+          "rank": 4
+        },
+        {
+          "etkdg_seed_metadata_only": "1564438771",
+          "frozen_energy_kcal_mol_metadata_only": "50.06745049",
+          "heavy_atom_isomeric_smiles_readback": "COc1cc(/C=C/C(=O)/C=C(O)\\C=C\\c2ccc(O)c(OC)c2)ccc1O",
+          "npr1": 0.08277028265317872,
+          "npr2": 0.9303608838467801,
+          "radius_of_gyration_A": 5.787822443474876,
+          "rank": 5
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP030",
+      "microstate_smiles_source": "COc1cc(/C=C/C(=O)C=C(O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+      "n_confs": 5,
+      "parent_inchikey": "VFLDPWHFBUODDF-FCXRPNKRSA-N",
+      "parent_pubchem_cid": "969516",
+      "parent_smiles_canonical": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+      "parent_smiles_source": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC(=C(C=C2)O)OC)O",
+      "primary_microstate_id": "neutral_keto_enol",
+      "primary_sdf": "inputs/structures/PP030__neutral_keto_enol.sdf",
+      "primary_sdf_sha256": "e7e48b105f62fa622306fb9b2ca9b50d2d05f835cfb5186ef290705cf29c31d0"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "1502029854",
+          "frozen_energy_kcal_mol_metadata_only": "44.26076803",
+          "heavy_atom_isomeric_smiles_readback": "O=C(/C=C/c1ccc(O)c(O)c1)O[C@H](Cc1ccc(O)c(O)c1)C(=O)[O-]",
+          "npr1": 0.09340426427227684,
+          "npr2": 0.9407783840794601,
+          "radius_of_gyration_A": 5.136278821450079,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "1502029854",
+          "frozen_energy_kcal_mol_metadata_only": "44.48283695",
+          "heavy_atom_isomeric_smiles_readback": "O=C(/C=C/c1ccc(O)c(O)c1)O[C@H](Cc1ccc(O)c(O)c1)C(=O)[O-]",
+          "npr1": 0.10560893170944798,
+          "npr2": 0.949190144908328,
+          "radius_of_gyration_A": 5.150538340870428,
+          "rank": 2
+        },
+        {
+          "etkdg_seed_metadata_only": "1502029854",
+          "frozen_energy_kcal_mol_metadata_only": "44.96107897",
+          "heavy_atom_isomeric_smiles_readback": "O=C(/C=C/c1ccc(O)c(O)c1)O[C@H](Cc1ccc(O)c(O)c1)C(=O)[O-]",
+          "npr1": 0.238910068205727,
+          "npr2": 0.8555464844449168,
+          "radius_of_gyration_A": 4.513717989522573,
+          "rank": 3
+        },
+        {
+          "etkdg_seed_metadata_only": "1502029854",
+          "frozen_energy_kcal_mol_metadata_only": "45.63145497",
+          "heavy_atom_isomeric_smiles_readback": "O=C(/C=C/c1ccc(O)c(O)c1)O[C@H](Cc1ccc(O)c(O)c1)C(=O)[O-]",
+          "npr1": 0.26008070603542477,
+          "npr2": 0.7938823157272127,
+          "radius_of_gyration_A": 4.474251968437035,
+          "rank": 4
+        },
+        {
+          "etkdg_seed_metadata_only": "1502029854",
+          "frozen_energy_kcal_mol_metadata_only": "46.09859483",
+          "heavy_atom_isomeric_smiles_readback": "O=C(/C=C/c1ccc(O)c(O)c1)O[C@H](Cc1ccc(O)c(O)c1)C(=O)[O-]",
+          "npr1": 0.12280312604377268,
+          "npr2": 0.8984970530739341,
+          "radius_of_gyration_A": 5.006089964049301,
+          "rank": 5
+        }
+      ],
+      "formal_charge": -1,
+      "guest_id": "PP031",
+      "microstate_smiles_source": "O=C(/C=C/c1ccc(O)c(O)c1)O[C@H](Cc1ccc(O)c(O)c1)C(=O)[O-]",
+      "n_confs": 5,
+      "parent_inchikey": "DOUMFZQKYFQNTF-WUTVXBCWSA-N",
+      "parent_pubchem_cid": "5281792",
+      "parent_smiles_canonical": "O=C(/C=C/c1ccc(O)c(O)c1)O[C@H](Cc1ccc(O)c(O)c1)C(=O)O",
+      "parent_smiles_source": "C1=CC(=C(C=C1C[C@H](C(=O)O)OC(=O)/C=C/C2=CC(=C(C=C2)O)O)O)O",
+      "primary_microstate_id": "anion_m1_carboxylate",
+      "primary_sdf": "inputs/structures/PP031__anion_m1_carboxylate.sdf",
+      "primary_sdf_sha256": "c1f86557c105e87f658f74a09d3b319f0de64553861436effd5944d9b80d36aa"
+    },
+    {
+      "conformers": [
+        {
+          "etkdg_seed_metadata_only": "436285094",
+          "frozen_energy_kcal_mol_metadata_only": "16.64729175",
+          "heavy_atom_isomeric_smiles_readback": "OCCc1ccc(O)c(O)c1",
+          "npr1": 0.2292742475182428,
+          "npr2": 0.8745025323009987,
+          "radius_of_gyration_A": 2.4551549858075763,
+          "rank": 1
+        },
+        {
+          "etkdg_seed_metadata_only": "436285094",
+          "frozen_energy_kcal_mol_metadata_only": "17.39279967",
+          "heavy_atom_isomeric_smiles_readback": "OCCc1ccc(O)c(O)c1",
+          "npr1": 0.1623079195592886,
+          "npr2": 0.8745360016032593,
+          "radius_of_gyration_A": 2.6254208075863796,
+          "rank": 2
+        },
+        {
+          "etkdg_seed_metadata_only": "436285094",
+          "frozen_energy_kcal_mol_metadata_only": "18.29841003",
+          "heavy_atom_isomeric_smiles_readback": "OCCc1ccc(O)c(O)c1",
+          "npr1": 0.1645607757804362,
+          "npr2": 0.8720629289744433,
+          "radius_of_gyration_A": 2.622757037308105,
+          "rank": 3
+        },
+        {
+          "etkdg_seed_metadata_only": "436285094",
+          "frozen_energy_kcal_mol_metadata_only": "18.34504943",
+          "heavy_atom_isomeric_smiles_readback": "OCCc1ccc(O)c(O)c1",
+          "npr1": 0.2366076930565485,
+          "npr2": 0.8134366245335946,
+          "radius_of_gyration_A": 2.445870756018929,
+          "rank": 4
+        },
+        {
+          "etkdg_seed_metadata_only": "436285094",
+          "frozen_energy_kcal_mol_metadata_only": "18.91635236",
+          "heavy_atom_isomeric_smiles_readback": "OCCc1ccc(O)c(O)c1",
+          "npr1": 0.2400530562642019,
+          "npr2": 0.873136687304557,
+          "radius_of_gyration_A": 2.4461264657162514,
+          "rank": 5
+        }
+      ],
+      "formal_charge": 0,
+      "guest_id": "PP032",
+      "microstate_smiles_source": "OCCc1ccc(O)c(O)c1",
+      "n_confs": 5,
+      "parent_inchikey": "JUUBCHWRXWPFFH-UHFFFAOYSA-N",
+      "parent_pubchem_cid": "82755",
+      "parent_smiles_canonical": "OCCc1ccc(O)c(O)c1",
+      "parent_smiles_source": "C1=CC(=C(C=C1CCO)O)O",
+      "primary_microstate_id": "neutral",
+      "primary_sdf": "inputs/structures/PP032__neutral.sdf",
+      "primary_sdf_sha256": "9fa3c698ba37f5cf6416d34830307d69e05d595421a4d804c20c937b94af48a6"
+    }
+  ],
+  "no_docking": true,
+  "no_fitting": true,
+  "no_outcome_selection": true,
+  "numpy_version": "2.2.6",
+  "output_sha256": {
+    "fingerprints.json": "44aabff62d9f353e40e5da6a094146b97e63bc80940cab64c85d9e84bf9142af",
+    "new_features.csv": "53973c07427941e36e5667dd548cbd9c737fbf7e920df1b9361648003f3ac0eb"
+  },
+  "platform": "Windows-11-10.0.26200-SP0",
+  "primary_conformer_count": 103,
+  "python_executable_sha256": "560b9ef7d856608ab8da02ded2dc8a1951ad1f424c382c0ec6a698874165a18e",
+  "python_full_version": "3.12.13 (main, Aug  7 2026, 02:26:41) [MSC v.1944 64 bit (AMD64)]",
+  "python_version": "3.12.13",
+  "rdkit_version": "2024.03.6",
+  "schema_version": 1,
+  "scope": "32 frozen guests, historical Vina score features only; no experimental or biological target",
+  "script_sha256": "79de672864a02741dfe933517e79bff8f200946033f38d9ff181ffcf679aa07f",
+  "source_snapshot_manifest_sha256": "d6e09b84768ee4783f72d93531b59b490a2de7a9eab967f1249a84d4d0438156",
+  "sources": [
+    {
+      "copied_file": "inputs/polyphenol_library.csv",
+      "sha256": "58c889a6f05f73667442763c7ad9a8ccfbb01fccd97b4ae46c2c65bf6668d7a6",
+      "size_bytes": 24873
+    },
+    {
+      "copied_file": "inputs/g0_manifest.json",
+      "sha256": "ac37158541287ac512956d753826fbf2847bb9d4cafdf132d0071fbf54104098",
+      "size_bytes": 220561
+    },
+    {
+      "copied_file": "inputs/pair_scores.csv",
+      "sha256": "73ffeebbdffefb77db6a47f2eeabc031fbd771678d9b09a72f3b592d1a6a0a76",
+      "size_bytes": 12096
+    },
+    {
+      "copied_file": "inputs/structures/PP001__neutral.sdf",
+      "sha256": "8ea10283f2136c3f34dca1b7ff15fb9a3d6c28299b25f14c7172c39bd4387ad1",
+      "size_bytes": 18650
+    },
+    {
+      "copied_file": "inputs/structures/PP002__neutral.sdf",
+      "sha256": "062f76d9a6613807e4b1fb4abb2814099e693e893815df74540f4e611f4a2fb6",
+      "size_bytes": 18665
+    },
+    {
+      "copied_file": "inputs/structures/PP003__neutral.sdf",
+      "sha256": "8a69801106be0c5202bf5e63f1602672137a0925dfed6a606edf158faad81ff3",
+      "size_bytes": 19135
+    },
+    {
+      "copied_file": "inputs/structures/PP004__neutral.sdf",
+      "sha256": "52d123d7c79f630e449ab76747f7622b89ce06bfa97b072db17021cf1fb98bbb",
+      "size_bytes": 19140
+    },
+    {
+      "copied_file": "inputs/structures/PP005__neutral.sdf",
+      "sha256": "fefffd50ced5b2ad01272de753ca45ad70e07ce3d70868545624bc8d4157f7a0",
+      "size_bytes": 25335
+    },
+    {
+      "copied_file": "inputs/structures/PP006__neutral.sdf",
+      "sha256": "b5c5cada47e7f5fbe8c41c2d086db049776b9ad2a8d055052afb80d8a39231ac",
+      "size_bytes": 25140
+    },
+    {
+      "copied_file": "inputs/structures/PP007__neutral.sdf",
+      "sha256": "520c660d9b1534ef7bd170de14d3d1d39836345853301c1f15bd2b6c518050e9",
+      "size_bytes": 25600
+    },
+    {
+      "copied_file": "inputs/structures/PP008__neutral.sdf",
+      "sha256": "dba49ec6073dd84178fab6a865d80f2022281709d48f755ff093d7ca796ddfd5",
+      "size_bytes": 25610
+    },
+    {
+      "copied_file": "inputs/structures/PP009__neutral.sdf",
+      "sha256": "848087cf51eda1da1b16fb1a7906d5025861745d2dae72d252b3a9ec4ce4c76b",
+      "size_bytes": 7046
+    },
+    {
+      "copied_file": "inputs/structures/PP010__neutral.sdf",
+      "sha256": "8ba5c6e1a062455732804a677b065cef3ea51a0f84c4593096afc35febe76c40",
+      "size_bytes": 3392
+    },
+    {
+      "copied_file": "inputs/structures/PP011__anion_m1_4prime.sdf",
+      "sha256": "9312144e4dec80f157a4a9f598226984331898cfeee1c15e1ec663d89fed5beb",
+      "size_bytes": 3505
+    },
+    {
+      "copied_file": "inputs/structures/PP012__neutral.sdf",
+      "sha256": "3e6380e262cac76807e49cb993570a6afc88406aa978d090c96fb205ad2dc28a",
+      "size_bytes": 6816
+    },
+    {
+      "copied_file": "inputs/structures/PP013__neutral.sdf",
+      "sha256": "d4bc551bd49dad8cd7d9fcd7ffa88866acb223398ee28fbca7530072043d5531",
+      "size_bytes": 6790
+    },
+    {
+      "copied_file": "inputs/structures/PP014__neutral.sdf",
+      "sha256": "44934b104ce57da2ea5e3cf16333bf7e4a82722143e60d26d383ff06d0ed9eb9",
+      "size_bytes": 3307
+    },
+    {
+      "copied_file": "inputs/structures/PP015__anion_m1_7.sdf",
+      "sha256": "95bb6e63f5ce4d62ded44355d1b53813afb0bc6d2136a06a34a33053427dec42",
+      "size_bytes": 3263
+    },
+    {
+      "copied_file": "inputs/structures/PP016__neutral.sdf",
+      "sha256": "66788d8e10ec5827d756844495ca98763bb7f4e90b54f5ee40a50794db65f175",
+      "size_bytes": 3220
+    },
+    {
+      "copied_file": "inputs/structures/PP017__neutral.sdf",
+      "sha256": "ea273a3ff6ded58567f06270b7487b85d0ff38bc85b26b455c7900447ac5265c",
+      "size_bytes": 13972
+    },
+    {
+      "copied_file": "inputs/structures/PP018__neutral.sdf",
+      "sha256": "caad52e7b3af16bb7cf17b59ac04e3d4f2bcf91f9c74def863816d2502938f2c",
+      "size_bytes": 19225
+    },
+    {
+      "copied_file": "inputs/structures/PP019__neutral.sdf",
+      "sha256": "3dd7f9303e86b55c89253bff5bfbba6c711e86a344638444316c8e24fc45e101",
+      "size_bytes": 17805
+    },
+    {
+      "copied_file": "inputs/structures/PP020__anion_m1_7.sdf",
+      "sha256": "dcf26f394fcb7419914ff199671d444a963d0f3a9f542c98ac51ec2a8db34414",
+      "size_bytes": 17895
+    },
+    {
+      "copied_file": "inputs/structures/PP021__anion_m1_carboxylate.sdf",
+      "sha256": "45ba0c20e10f71c365f559fe1ced5792f4c797efee22fd8589de2afaf467e248",
+      "size_bytes": 2222
+    },
+    {
+      "copied_file": "inputs/structures/PP022__anion_m1_carboxylate.sdf",
+      "sha256": "9fd03714bae80fc80df53736d3b10c14b57a166b145c76f041c853aca6083df4",
+      "size_bytes": 4943
+    },
+    {
+      "copied_file": "inputs/structures/PP023__anion_m1_carboxylate.sdf",
+      "sha256": "dd58f8fef8c8666f0cf8b6c432e57e4e343982d920e5fa6dff7badcd9b72d7e1",
+      "size_bytes": 5438
+    },
+    {
+      "copied_file": "inputs/structures/PP024__anion_m1_carboxylate.sdf",
+      "sha256": "21acdd2f38d6f6d9cb5c0d65dabda5a4e79ae2d13b74c3c9f60ed68044e54247",
+      "size_bytes": 2390
+    },
+    {
+      "copied_file": "inputs/structures/PP025__anion_m1_carboxylate.sdf",
+      "sha256": "1c0904ec14fcbe1de3da3eaa51863978c03287eb1adf961080eaea4f1c6c2f84",
+      "size_bytes": 2719
+    },
+    {
+      "copied_file": "inputs/structures/PP026__neutral.sdf",
+      "sha256": "a31ed17e2fb2cde8ec2b6cdd43fa3d0150b4c08d409eb7fc41462df4f9d1fdec",
+      "size_bytes": 3212
+    },
+    {
+      "copied_file": "inputs/structures/PP027__neutral.sdf",
+      "sha256": "715364ea75f10138bd8139248aadc517ea0fa16dc6ec981e9f8de8d37e1791e7",
+      "size_bytes": 14812
+    },
+    {
+      "copied_file": "inputs/structures/PP028__anion_m1_carboxylate.sdf",
+      "sha256": "f8000a9bbf24110fde74f59bdc4a0608716e6a5d45b9a0f6ff575bbaf8d01c2f",
+      "size_bytes": 21810
+    },
+    {
+      "copied_file": "inputs/structures/PP029__neutral.sdf",
+      "sha256": "2d86e46ce4432316b4962683b0129937464a1e7b7a6655b15c1a02747cb93604",
+      "size_bytes": 3212
+    },
+    {
+      "copied_file": "inputs/structures/PP030__neutral_keto_enol.sdf",
+      "sha256": "e7e48b105f62fa622306fb9b2ca9b50d2d05f835cfb5186ef290705cf29c31d0",
+      "size_bytes": 23840
+    },
+    {
+      "copied_file": "inputs/structures/PP031__anion_m1_carboxylate.sdf",
+      "sha256": "c1f86557c105e87f658f74a09d3b319f0de64553861436effd5944d9b80d36aa",
+      "size_bytes": 21305
+    },
+    {
+      "copied_file": "inputs/structures/PP032__neutral.sdf",
+      "sha256": "9fa3c698ba37f5cf6416d34830307d69e05d595421a4d804c20c937b94af48a6",
+      "size_bytes": 12550
+    }
+  ],
+  "status": "FEATURE_PREPARATION_QC_PASSED_NO_FIT",
+  "submission_redaction": "Local machine locations removed; molecular source hashes retained."
+}

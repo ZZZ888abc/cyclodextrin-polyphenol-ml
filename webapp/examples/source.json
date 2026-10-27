@@ -1,0 +1,10 @@
+{
+  "name": "Morin",
+  "name_zh": "桑色素",
+  "pubchem_cid": 5281670,
+  "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5281670",
+  "download": "PubChem compound page / Download / 2D Structure / SDF",
+  "retrieved_date": "2026-10-04",
+  "sha256": "fb13612177c71e8996a0642a2d028947785d2848bccf0a4b1404cba36f974c17",
+  "purpose": "Bundled public example; upload your own single neutral phenolic SDF using the same interface."
+}

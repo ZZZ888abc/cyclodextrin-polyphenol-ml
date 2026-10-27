@@ -1,0 +1,449 @@
+{
+  "protocol_id": "native_cd_structural_nested_optimization_20261003_v2",
+  "created_at_utc": "2026-10-03T07:37:16.063217+00:00",
+  "guest_nested": {
+    "original_alpha1": {
+      "mae": 0.23171069712556672,
+      "rmse": 0.2804748974847536,
+      "r2": 0.8790892385357713,
+      "best_host_accuracy": 0.96875,
+      "per_host_mae": {
+        "alpha": 0.2359309688544449,
+        "beta": 0.23834403443779956,
+        "gamma": 0.22085708808445573
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.3652141177441406,
+        "gamma-alpha": 0.37750229091796866,
+        "gamma-beta": 0.11937475069335932
+      }
+    },
+    "host_mean": {
+      "mae": 0.5556975211760753,
+      "rmse": 0.7036387376682257,
+      "r2": 0.2390143944185269,
+      "best_host_accuracy": 0.96875,
+      "per_host_mae": {
+        "alpha": 0.37172002645161284,
+        "beta": 0.6281063626814517,
+        "gamma": 0.6672661743951614
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.3576932805645162,
+        "gamma-alpha": 0.37213936036290324,
+        "gamma-beta": 0.11904475832661282
+      }
+    },
+    "mw": {
+      "mae": 0.3696758645189259,
+      "rmse": 0.42828864768956365,
+      "r2": 0.718064290454682,
+      "best_host_accuracy": 0.96875,
+      "per_host_mae": {
+        "alpha": 0.27959662970479515,
+        "beta": 0.4084105164048111,
+        "gamma": 0.4210204474471716
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.36894419367046194,
+        "gamma-alpha": 0.380447499328464,
+        "gamma-beta": 0.11983711017317492
+      }
+    },
+    "additive": {
+      "mae": 0.23321154738223374,
+      "rmse": 0.28334871827313507,
+      "r2": 0.8765987766210108,
+      "best_host_accuracy": 0.96875,
+      "per_host_mae": {
+        "alpha": 0.2378186684546035,
+        "beta": 0.23935303597484897,
+        "gamma": 0.22246293771724884
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.3625788123418031,
+        "gamma-alpha": 0.37546770961304876,
+        "gamma-beta": 0.11918580186492028
+      }
+    },
+    "interaction": {
+      "mae": 0.19976883341982152,
+      "rmse": 0.2463710538026972,
+      "r2": 0.9067054396180018,
+      "best_host_accuracy": 0.96875,
+      "per_host_mae": {
+        "alpha": 0.15629819562190495,
+        "beta": 0.25845550162419706,
+        "gamma": 0.18455280301336258
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.28396136217479223,
+        "gamma-alpha": 0.22014529783842463,
+        "gamma-beta": 0.09767531706630123
+      }
+    },
+    "shape_interaction": {
+      "mae": 0.16743754232528119,
+      "rmse": 0.21191121822373124,
+      "r2": 0.9309784263665799,
+      "best_host_accuracy": 0.9375,
+      "per_host_mae": {
+        "alpha": 0.17610321906901652,
+        "beta": 0.18442884644547963,
+        "gamma": 0.14178056146134743
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.2450977764126658,
+        "gamma-alpha": 0.21985075483622488,
+        "gamma-beta": 0.0808718320699805
+      }
+    },
+    "fingerprint_kernel": {
+      "mae": 0.14881603458414075,
+      "rmse": 0.1968189430014435,
+      "r2": 0.9404597367341002,
+      "best_host_accuracy": 0.96875,
+      "per_host_mae": {
+        "alpha": 0.14582684958109687,
+        "beta": 0.1745645489679966,
+        "gamma": 0.12605670520332876
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.20102454482200893,
+        "gamma-alpha": 0.17524044877375497,
+        "gamma-beta": 0.08225605498823182
+      }
+    },
+    "nested_selected": {
+      "mae": 0.15436387310579336,
+      "rmse": 0.20425098584904575,
+      "r2": 0.9358782623138518,
+      "best_host_accuracy": 0.96875,
+      "per_host_mae": {
+        "alpha": 0.15303184954229324,
+        "beta": 0.17893447757507627,
+        "gamma": 0.13112529220001057
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.19818947346789223,
+        "gamma-alpha": 0.17310403580924041,
+        "gamma-beta": 0.08155739659862968
+      }
+    }
+  },
+  "scaffold_nested": {
+    "original_alpha1": {
+      "mae": 0.31710812102638347,
+      "rmse": 0.38546664448072704,
+      "r2": 0.7716239448523002,
+      "best_host_accuracy": 0.96875,
+      "per_host_mae": {
+        "alpha": 0.2856845641247724,
+        "beta": 0.35181215430942797,
+        "gamma": 0.3138276446449502
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.39527910628776974,
+        "gamma-alpha": 0.41149451478158705,
+        "gamma-beta": 0.1261980069810963
+      }
+    },
+    "host_mean": {
+      "mae": 0.6054264435266822,
+      "rmse": 0.7678149915208112,
+      "r2": 0.09387078033597285,
+      "best_host_accuracy": 0.96875,
+      "per_host_mae": {
+        "alpha": 0.39970494707064275,
+        "beta": 0.686761844586341,
+        "gamma": 0.7298125389230627
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.38799070780386047,
+        "gamma-alpha": 0.4066479310558797,
+        "gamma-beta": 0.12557152119232523
+      }
+    },
+    "mw": {
+      "mae": 0.44676568424211266,
+      "rmse": 0.5126078208245441,
+      "r2": 0.5961245860632371,
+      "best_host_accuracy": 0.96875,
+      "per_host_mae": {
+        "alpha": 0.32738271407936625,
+        "beta": 0.5042549778735866,
+        "gamma": 0.5086593607733851
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.3998867854513476,
+        "gamma-alpha": 0.41542511117071185,
+        "gamma-beta": 0.12635025720565202
+      }
+    },
+    "additive": {
+      "mae": 0.32246498756751124,
+      "rmse": 0.391707443896498,
+      "r2": 0.7641691534269288,
+      "best_host_accuracy": 0.96875,
+      "per_host_mae": {
+        "alpha": 0.2870385435540559,
+        "beta": 0.35986254731654105,
+        "gamma": 0.3204938718319367
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.39346059226444274,
+        "gamma-alpha": 0.41023083357937795,
+        "gamma-beta": 0.12758217280122286
+      }
+    },
+    "interaction": {
+      "mae": 0.31738421951006196,
+      "rmse": 0.38630026817563684,
+      "r2": 0.7706350885943029,
+      "best_host_accuracy": 0.96875,
+      "per_host_mae": {
+        "alpha": 0.2004555458450117,
+        "beta": 0.43306633396667193,
+        "gamma": 0.31863077871850237
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.4176259605472,
+        "gamma-alpha": 0.31424272679423515,
+        "gamma-beta": 0.1274190074676239
+      }
+    },
+    "shape_interaction": {
+      "mae": 0.24404047777597493,
+      "rmse": 0.3083202283989753,
+      "r2": 0.8538896441761809,
+      "best_host_accuracy": 0.9375,
+      "per_host_mae": {
+        "alpha": 0.21025310465563543,
+        "beta": 0.29563624146471024,
+        "gamma": 0.22623208720757915
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.34802461073177593,
+        "gamma-alpha": 0.2872533620967156,
+        "gamma-beta": 0.10064633570179798
+      }
+    },
+    "fingerprint_kernel": {
+      "mae": 0.28017659348346724,
+      "rmse": 0.33646747025610485,
+      "r2": 0.8259944397437247,
+      "best_host_accuracy": 0.96875,
+      "per_host_mae": {
+        "alpha": 0.20569311791358388,
+        "beta": 0.36474887699654035,
+        "gamma": 0.27008778554027757
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.37045010548688223,
+        "gamma-alpha": 0.2871126633762763,
+        "gamma-beta": 0.11154404142640778
+      }
+    },
+    "nested_selected": {
+      "mae": 0.24933909155818332,
+      "rmse": 0.3232725929691023,
+      "r2": 0.8393744107919613,
+      "best_host_accuracy": 0.9375,
+      "per_host_mae": {
+        "alpha": 0.20511129629618463,
+        "beta": 0.31271730791128116,
+        "gamma": 0.23018867046708416
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.3702474855377976,
+        "gamma-alpha": 0.29635175371567135,
+        "gamma-beta": 0.11377081888886387
+      }
+    }
+  },
+  "identical_feature_sensitivity": {
+    "original_alpha1": {
+      "mae": 0.2372019620685061,
+      "rmse": 0.2878533656067638,
+      "r2": 0.8726439491746317,
+      "best_host_accuracy": 0.96875,
+      "per_host_mae": {
+        "alpha": 0.24326672349867787,
+        "beta": 0.24332293699348778,
+        "gamma": 0.22501622571335275
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.3699996572304688,
+        "gamma-alpha": 0.38302463056451597,
+        "gamma-beta": 0.12029919233992778
+      }
+    },
+    "host_mean": {
+      "mae": 0.561613586168706,
+      "rmse": 0.7095395505592833,
+      "r2": 0.22619741282723316,
+      "best_host_accuracy": 0.96875,
+      "per_host_mae": {
+        "alpha": 0.37430439213626254,
+        "beta": 0.6352540393401929,
+        "gamma": 0.6752823270296627
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.3621784778847331,
+        "gamma-alpha": 0.3774930336588802,
+        "gamma-beta": 0.12001714207480516
+      }
+    },
+    "mw": {
+      "mae": 0.37725551208316094,
+      "rmse": 0.43507105554232006,
+      "r2": 0.7090640805809708,
+      "best_host_accuracy": 0.96875,
+      "per_host_mae": {
+        "alpha": 0.2911736455450813,
+        "beta": 0.4149800529813529,
+        "gamma": 0.4256128377230486
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.37358689911523446,
+        "gamma-alpha": 0.3858256887721941,
+        "gamma-beta": 0.11991398836308892
+      }
+    },
+    "additive": {
+      "mae": 0.24154943346624255,
+      "rmse": 0.2925990010804625,
+      "r2": 0.8684100752422519,
+      "best_host_accuracy": 0.96875,
+      "per_host_mae": {
+        "alpha": 0.24120781780059727,
+        "beta": 0.25099214243619317,
+        "gamma": 0.23244834016193724
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.3647032936243494,
+        "gamma-alpha": 0.3789992450891856,
+        "gamma-beta": 0.12077479419481996
+      }
+    },
+    "interaction": {
+      "mae": 0.21265981990797359,
+      "rmse": 0.266203117482538,
+      "r2": 0.8910811030076289,
+      "best_host_accuracy": 0.96875,
+      "per_host_mae": {
+        "alpha": 0.1535335988440255,
+        "beta": 0.2798044092699618,
+        "gamma": 0.20464145160993352
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.31607627967282,
+        "gamma-alpha": 0.2454431484119305,
+        "gamma-beta": 0.10630149057441363
+      }
+    },
+    "shape_interaction": {
+      "mae": 0.17230338345923393,
+      "rmse": 0.2160314465702694,
+      "r2": 0.9282683356239878,
+      "best_host_accuracy": 0.9375,
+      "per_host_mae": {
+        "alpha": 0.17722466740535733,
+        "beta": 0.19130676157629947,
+        "gamma": 0.14837872139604497
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.25628904200912184,
+        "gamma-alpha": 0.2239901114641887,
+        "gamma-beta": 0.0789953190068988
+      }
+    },
+    "fingerprint_kernel": {
+      "mae": 0.15762065287700275,
+      "rmse": 0.2080147650670253,
+      "r2": 0.9334933173722815,
+      "best_host_accuracy": 0.96875,
+      "per_host_mae": {
+        "alpha": 0.15210397385729,
+        "beta": 0.18609559427439268,
+        "gamma": 0.13466239049932555
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.21658350029128304,
+        "gamma-alpha": 0.18467055661978896,
+        "gamma-beta": 0.08264659927627108
+      }
+    },
+    "nested_selected": {
+      "mae": 0.17617965324363385,
+      "rmse": 0.23150411236809817,
+      "r2": 0.9176251986037747,
+      "best_host_accuracy": 0.9375,
+      "per_host_mae": {
+        "alpha": 0.1768810428951809,
+        "beta": 0.19997642370677632,
+        "gamma": 0.15168149312894444
+      },
+      "pairwise_cd_gap_mae": {
+        "beta-alpha": 0.2503138196796848,
+        "gamma-alpha": 0.21274003372281963,
+        "gamma-beta": 0.08412530347788974
+      }
+    }
+  },
+  "paired_error_bootstrap": {
+    "mean": 0.07734682401977336,
+    "interval95": [
+      0.043003531676724084,
+      0.10993497705443456
+    ],
+    "unit": "32 guest groups; fixed nested-OOF errors",
+    "interpretation": "Descriptive paired-error stability; no retraining confidence or external prediction coverage"
+  },
+  "promotion_checks": {
+    "guest_mae_lower": true,
+    "guest_rmse_nonincreasing": true,
+    "scaffold_mae_lower": true,
+    "scaffold_rmse_nonincreasing": true,
+    "per_host_scaffold_nonregression": true,
+    "paired_error_stability_positive": true
+  },
+  "candidate_promoted": true,
+  "recommended_model": "candidate",
+  "full_data_selected_candidate": {
+    "family": "fingerprint_kernel",
+    "alpha": 1.0,
+    "inner_mae": 0.16496240963567596
+  },
+  "selection_stability": {
+    "guest": {
+      "fingerprint_kernel": 31,
+      "shape_interaction": 1
+    },
+    "scaffold": {
+      "shape_interaction": 11,
+      "interaction": 1
+    },
+    "identical_feature": {
+      "fingerprint_kernel": 14,
+      "shape_interaction": 12
+    }
+  },
+  "fit_accounting": {
+    "outer_folds": 70,
+    "candidates": 19,
+    "inner_folds": 4,
+    "actual_estimator_fits": 5887
+  },
+  "original_model_sha256": "22a5a1fa63d189e23c795d386eed88a8e34d91853c7fdb5156fbd899e3ac1be5",
+  "elapsed_seconds": 50.94421600003261,
+  "formal_A0_passed": false,
+  "limitations": [
+    "Retrospective second phase after inspecting phase-one scores on the same32 guests; no fresh confirmatory test",
+    "96 rows are32 dependent three-host groups; external chemistry must be validated prospectively",
+    "Tannic labels excluded; size and flexibility remain far outside training",
+    "Best-host accuracy compared with always-beta31/32 baseline",
+    "Parent fingerprints versus primary docking-state shapes are distinct representations; PP030 policy in feature provenance",
+    "Vina score surrogate only; not binding free energy, loading or biological efficacy"
+  ]
+}

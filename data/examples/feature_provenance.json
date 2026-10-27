@@ -1,0 +1,109 @@
+{
+  "conformers": [
+    {
+      "copied_sdf": "inputs/tannic_acid_external/tannic_gc01.sdf",
+      "npr1": 0.5246148283914628,
+      "npr2": 0.734453840638268,
+      "radius_of_gyration_A": 7.1868579014430285,
+      "rank": 1,
+      "sdf_sha256": "dda15ff79eb7de8274857861fafe5ab536d72ac6ff8905b46a755a23889df239",
+      "stereo_3d_verified": true
+    },
+    {
+      "copied_sdf": "inputs/tannic_acid_external/tannic_gc02.sdf",
+      "npr1": 0.3660611768704449,
+      "npr2": 0.7932833519525104,
+      "radius_of_gyration_A": 7.910158684392386,
+      "rank": 2,
+      "sdf_sha256": "63d3366807e03a7428b0d2d468b401c388a844915ed8074b9f26eecf7eafeeff",
+      "stereo_3d_verified": true
+    },
+    {
+      "copied_sdf": "inputs/tannic_acid_external/tannic_gc03.sdf",
+      "npr1": 0.5765845633497482,
+      "npr2": 0.7376186985598114,
+      "radius_of_gyration_A": 7.484475305352719,
+      "rank": 3,
+      "sdf_sha256": "fa83cb0c37a2d13ef5faf0a4086599bc6e73777d02fc9385a89f8a492601cfc9",
+      "stereo_3d_verified": true
+    },
+    {
+      "copied_sdf": "inputs/tannic_acid_external/tannic_gc04.sdf",
+      "npr1": 0.37285372998726124,
+      "npr2": 0.9014602491823398,
+      "radius_of_gyration_A": 8.120467569546266,
+      "rank": 4,
+      "sdf_sha256": "9f414e9dcf32a8e36b445649c4319fcdfd2d1a1f01b06316c1ac4c1c94fb2488",
+      "stereo_3d_verified": true
+    },
+    {
+      "copied_sdf": "inputs/tannic_acid_external/tannic_gc05.sdf",
+      "npr1": 0.5304557777177128,
+      "npr2": 0.6986501198680487,
+      "radius_of_gyration_A": 8.012721599066943,
+      "rank": 5,
+      "sdf_sha256": "ac29ea067f087abf612f544a673807872977204a647482c8c3b0553907c8b685",
+      "stereo_3d_verified": true
+    }
+  ],
+  "ensemble_policy": "Use all five already frozen pre-docking MMFF conformers, equal arithmetic weight; no new geometry generation, energy selection, docking outcome selection or fitting",
+  "fitting_performed": false,
+  "formal_charge": 0,
+  "guest_id": "NEW_TANNIC_ACID_CID16129778",
+  "identity_policy": "One defined PubChem neutral TA molecule; explicit neutral assumption without pH assignment; not a characterized commercial TA mixture",
+  "n_confs": 5,
+  "output_sha256": {
+    "tannic_fingerprints.json": "75b57aeef3d17c9421e4f0567237b91e2bc3a4578980bd699f28aae5079a7a75",
+    "tannic_new_features.csv": "5f7415fddfa961c283f2e3ea103dd21547e87769bd63aaf8baa8bd423af14f74"
+  },
+  "parent_inchikey": "LRBQNJMCXXYXIU-PPKXGCFTSA-N",
+  "parent_pubchem_cid": 16129778,
+  "parent_smiles_source": "C1=C(C=C(C(=C1O)O)O)C(=O)OC2=CC(=CC(=C2O)O)C(=O)OC[C@@H]3[C@H]([C@@H]([C@H]([C@@H](O3)OC(=O)C4=CC(=C(C(=C4)OC(=O)C5=CC(=C(C(=C5)O)O)O)O)O)OC(=O)C6=CC(=C(C(=C6)OC(=O)C7=CC(=C(C(=C7)O)O)O)O)O)OC(=O)C8=CC(=C(C(=C8)OC(=O)C9=CC(=C(C(=C9)O)O)O)O)O)OC(=O)C1=CC(=C(C(=C1)OC(=O)C1=CC(=C(C(=C1)O)O)O)O)O",
+  "python_version": "3.12.13",
+  "rdkit_version": "2024.03.6",
+  "schema_version": 1,
+  "script_sha256": "79de672864a02741dfe933517e79bff8f200946033f38d9ff181ffcf679aa07f",
+  "shape_definition": "RDKit Descriptors3D RadiusOfGyration/NPR1/NPR2; Chem.RemoveHs; useAtomicMasses=True; same implementation and mean aggregation as32guest training preparation",
+  "snapshot_manifest_sha256": "e526f11acf680b5fac5c6597a694e46791ab82d8325ee0b3cfeaadd6811a9dfb",
+  "sources": [
+    {
+      "copied_file": "inputs/tannic_acid_external/pubchem_16129778.json",
+      "sha256": "4b44c0e525c87037decd8b26f1cdb4ef399b2c3b3f7bc6ab3921b4aa280cbb3f",
+      "size_bytes": 560
+    },
+    {
+      "copied_file": "inputs/tannic_acid_external/preparation_qc.json",
+      "sha256": "40a683c5f0c8a7514ac7554f8793f743c55306e6d872b0509be4c04b67dd87d2",
+      "size_bytes": 6159
+    },
+    {
+      "copied_file": "inputs/tannic_acid_external/tannic_gc01.sdf",
+      "sha256": "dda15ff79eb7de8274857861fafe5ab536d72ac6ff8905b46a755a23889df239",
+      "size_bytes": 15046
+    },
+    {
+      "copied_file": "inputs/tannic_acid_external/tannic_gc02.sdf",
+      "sha256": "63d3366807e03a7428b0d2d468b401c388a844915ed8074b9f26eecf7eafeeff",
+      "size_bytes": 15046
+    },
+    {
+      "copied_file": "inputs/tannic_acid_external/tannic_gc03.sdf",
+      "sha256": "fa83cb0c37a2d13ef5faf0a4086599bc6e73777d02fc9385a89f8a492601cfc9",
+      "size_bytes": 15046
+    },
+    {
+      "copied_file": "inputs/tannic_acid_external/tannic_gc04.sdf",
+      "sha256": "9f414e9dcf32a8e36b445649c4319fcdfd2d1a1f01b06316c1ac4c1c94fb2488",
+      "size_bytes": 15046
+    },
+    {
+      "copied_file": "inputs/tannic_acid_external/tannic_gc05.sdf",
+      "sha256": "ac29ea067f087abf612f544a673807872977204a647482c8c3b0553907c8b685",
+      "size_bytes": 15046
+    }
+  ],
+  "status": "EXTERNAL_INPUT_FEATURE_QC_PASSED_NO_TARGET_LABELS",
+  "target_labels_read": false,
+  "training_rows_modified": false,
+  "submission_redaction": "Local machine locations removed; molecular source hashes retained."
+}

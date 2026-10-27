@@ -1,0 +1,75 @@
+{
+  "name": "Morin",
+  "pubchem_cid": 5281670,
+  "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5281670",
+  "inchikey": "YXOLAZRVSSWPPT-UHFFFAOYSA-N",
+  "parent_smiles": "O=c1c(O)c(-c2ccc(O)cc2O)oc2cc(O)cc(O)c12",
+  "rdkit_version": "2024.03.6",
+  "microstate": "Neutral illustrative state; not a pH-dependent speciation calculation",
+  "fingerprint": {
+    "radius": 2,
+    "bits": 2048,
+    "includeChirality": true
+  },
+  "not_in_training_identities": true,
+  "feature_ranges": [
+    {
+      "feature": "formal_charge",
+      "value": 0,
+      "training_min": -1.0,
+      "training_max": 0.0,
+      "within_range": true
+    },
+    {
+      "feature": "molecular_weight",
+      "value": 302.23799999999994,
+      "training_min": 154.165,
+      "training_max": 458.375,
+      "within_range": true
+    },
+    {
+      "feature": "tpsa",
+      "value": 131.36,
+      "training_min": 38.69,
+      "training_max": 197.37,
+      "within_range": true
+    },
+    {
+      "feature": "hbd",
+      "value": 5,
+      "training_min": 1.0,
+      "training_max": 8.0,
+      "within_range": true
+    },
+    {
+      "feature": "hba",
+      "value": 7,
+      "training_min": 2.0,
+      "training_max": 11.0,
+      "within_range": true
+    },
+    {
+      "feature": "rotatable_bonds",
+      "value": 1,
+      "training_min": 0.0,
+      "training_max": 8.0,
+      "within_range": true
+    },
+    {
+      "feature": "aromatic_rings",
+      "value": 3,
+      "training_min": 1.0,
+      "training_max": 4.0,
+      "within_range": true
+    },
+    {
+      "feature": "phenolic_oxygen_count",
+      "value": 5,
+      "training_min": 1.0,
+      "training_max": 8.0,
+      "within_range": true
+    }
+  ],
+  "scope": "Feature-wise training bounds only; prospective prediction is unvalidated",
+  "created_utc": "2026-10-04T06:56:57.171590+00:00"
+}

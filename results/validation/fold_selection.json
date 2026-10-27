@@ -1,0 +1,7848 @@
+{
+  "guest": [
+    {
+      "outer_group": "PP001",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5530910708683965
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3631918475082824
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3628370200140923
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3838588266747732
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5784874471026559
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.229965538602837
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.228891205700858
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.28162138635264056
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.45918990146484745
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.20031689999191235
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19979539080672767
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.26161632670024443
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.43830117300363014
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.18563455335399348
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.23056557318992887
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.44186119040219946
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.1683232654974355
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23819757468233715
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.42539045075739734
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP002",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5508168123486443
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3604898807661949
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3597339765260116
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.38379180554035136
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5791468226388647
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.22685993412252717
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.22823018254274263
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2819863585467212
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4600024847776991
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.19752415682958457
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19828745008369597
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.26067991939173074
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.43915440225977037
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.18421924468887133
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.23098301849197
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4423407259549066
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.1679921402040532
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23720369636859878
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4261906657993981
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 0.1,
+        "interaction": 0.1,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP003",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5511251080557503
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3610299895318709
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3607965893466462
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.382963636489118
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5771864992217371
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.22960939474067998
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.2255749889822312
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.28032225851883513
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.45863422102389806
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.19796308565833848
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19712151849832216
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2625455736292246
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.43800193528638787
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.1854597151865034
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.23016271336384722
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.44083253830954056
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.16798680766752866
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.2393722756278919
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4249649417484518
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP004",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5523067233403459
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.36197287380482907
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.36159503614167215
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3835616270697562
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5777349950821331
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.22985725833793125
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.22605875234876688
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.28079058422125236
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.459417723942303
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.19955851410643205
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19802108966303827
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2630087307965726
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.43878723147857057
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.18625302807878957
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22979116414096967
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4416202810289382
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.16830267052271666
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23961779346637596
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4257069482042778
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP005",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5412858189547296
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.36377994309535816
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.36418659744458654
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3855785391927377
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5754916945597709
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.22319458175529447
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.21973600792681885
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2771585023457863
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4582931854959802
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.19418230763576377
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.1937992321202748
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.25848013688116667
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4372267145883959
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.1876135150648132
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.23062404419634047
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.44205216454026725
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.16466046742334825
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.2353931273912158
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.42411843031029284
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP006",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5410238472551425
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.36470728437803623
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.36520082364612805
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3869563281079485
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5746657790272487
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.22468306859896117
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.22111840562241597
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.27780309261038855
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.45767673627521444
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.1952027856539461
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19481467296710492
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.25987447006021874
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.43694699044732455
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.1836493886942386
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.23067282721529653
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.44279859128737215
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.16074766122876652
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23603455218050332
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4238835406894976
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP007",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5395002333491117
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.36384742715111446
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3645799337700585
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3850306166753743
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.570764031770216
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.2231039637291708
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.2212780244940368
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2749154084453867
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.45234166882539967
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.1982954465071778
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19753039048213633
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2572522323241774
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4320961387598087
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.18657405941050126
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22849389352830626
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.436884777487599
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.16570165480447135
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23470532784736856
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.41920509626634
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP008",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5368189290077139
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.36271038482907986
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.36286667011546225
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.38339655234339687
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.569926128378501
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.22424049960755213
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.222566183825743
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.27398401983587845
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.453023395691163
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.203061517094872
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.20213485710225337
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.261090766950306
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4333068522103595
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.18211015294431618
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.2251300102825703
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.43826036959080295
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.16187530726418412
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23604688877245436
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.42039525429419694
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP009",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5519926394004208
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3597716331698878
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3593729809386547
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.38376932311047557
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.577342178347542
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.22622400847465987
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.22594461690671036
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2812670942642746
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.45983213340989454
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.2062610005565227
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.20556062277981269
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2649428187947155
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4399471913384433
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.1892268154871172
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22987332613248454
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4418446104199076
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.16819521088504422
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23953375622721976
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.42678138569758733
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP010",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.553457726641733
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.36208279215379763
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.36147360498284414
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3852624295765042
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5799104220798428
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.22644479708550996
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.2269664099501588
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.28255436207933504
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.46178518595585055
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.20483241889359588
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.20428242182865614
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.26479744834835833
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.44137300153075215
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.18792197552444778
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.23003372929420243
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.44312584506679925
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.16676441676576714
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23876491920041523
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.42807183174325725
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 0.1,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP011",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5470881917720507
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3542753960308019
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.354478800683138
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.37954791544108313
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5716577188941704
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.22614009063633103
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.2191606215202859
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2785551893370483
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4550660962824305
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.1967491646430573
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.1926155787085105
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.25668609957462085
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4344958905919802
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.17949551024836924
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22234855899541464
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4368779252486734
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.15687514460478444
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23191677579834422
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4213639480202902
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP012",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5521460350716847
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3610592765561226
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3605669155406171
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3841432540029992
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5778681218843892
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.2364162916656235
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.2249373519065406
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.28261576651750747
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4611620110909392
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.20690218428096696
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.1954960220128515
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.25983296610594275
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.44099326961165336
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.17759892503567384
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22462164068314475
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.44268304493432187
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.15566208309959573
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23408281738532932
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.42758033346652763
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP013",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5497625588491507
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.35802944931442915
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.35755909745226644
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.38303310961047243
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5797499726143919
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.23622205804843066
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.22652444080813156
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2843707839441886
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4634453093590306
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.20275199244449527
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19236400223049474
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.26082541833264955
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4431205426552073
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.17420563002181413
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22515980707637073
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.44408098028711496
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.15658806602471112
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23575466881731333
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.42997897928855966
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP014",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5537423928527738
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3605847223721197
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3598310594730047
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3850286644685213
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5826287099468045
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.2437380945796866
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.23098595825556775
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2859819341653771
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.46476351015019784
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.20862465023540522
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19556379343146663
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.26170409555139207
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4439606264681952
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.17589196811724625
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22526511616008077
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4443589026915821
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.15759676856014077
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23667386384682101
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.43078778697897
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP015",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5512672595809958
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3571456896452698
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.35640332113955886
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.38152068061250843
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5788384721365739
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.25839741123209525
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.24526957896576798
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2881242172889578
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.46025629389985173
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.23741753548135264
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.21408165947480354
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2632781120003848
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4393236188662199
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.18438929008377267
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.2308551694198316
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4396889272020636
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.16554192548011204
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23641622892317796
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4259832803887418
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP016",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5541360304129657
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.35859535583836094
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.35786882036037015
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.382546882856581
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5811065549946578
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.2749261371969803
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.25662850611458454
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2996100728166257
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4648607319592917
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.25070090600556816
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.22477734134322155
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.27399896443611077
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.44483794568757606
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.18702892066234691
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.23710496499880102
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4432906878911102
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.17363417666437453
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.2472265713687983
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.43163884157501403
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP017",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5522207532554153
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.35938034312739087
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3587339654618636
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3835246951414236
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5815462277767284
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.2741176244223168
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.25243709078042187
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2970145213751483
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.46586026897849725
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.2517486126967609
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.2189894206521175
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2703869559227502
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.445962954845174
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.18591978011317872
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.23745418366013676
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4447205647344406
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.17402820465976562
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.2458573802999053
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4328316971766076
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP018",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5491890707540518
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.36133587760038194
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3608910457055821
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.385595243129161
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5799371711135113
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.27114794255143043
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.2497962926312726
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.29649912266626927
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4640746615045543
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.24653231693509522
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.21509218065399244
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.26889448750268297
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4442301182674932
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.1824345494469302
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.23724834989403903
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.44494034079355915
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.17224916386195427
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.24468285292926978
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.43100811459993993
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP019",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5469319195755417
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3557785454082469
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3555058611887704
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.37961840439525885
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5784341242238303
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.2595478999499869
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.24183524831826692
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.29255358997833936
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4644810437610843
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.23453563271779299
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.20742234357187952
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2637241574630705
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.44499108584257574
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.18155185916205985
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.2359527620856592
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4463799642642816
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.17066220542221322
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.24221331414499161
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.43193153474051
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP020",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5450474312790246
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.355282640048317
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.35513077957530037
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.38017994766422
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5764395063270029
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.25431825057079804
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.23607802683604517
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.283035224013191
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4587075366445337
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.22774372704888704
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.20172241058443996
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.25163885008295866
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4379921570949676
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.18130507774670965
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22994699673927607
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4398378904490433
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.1592518126889497
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.2287821239956474
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.424982610211364
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP021",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5151090319849618
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.36030953000743543
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3602474813415282
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.38696323085850254
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5782119185546919
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.23681974535425526
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.2201566778441566
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.26760436805488846
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4581636361631597
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.21115166623207415
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19463834629877474
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.24527498934810826
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.43982273939691613
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.16890498274408342
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.2257404971224436
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4389730403915193
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.14609752455502428
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.22136971590362275
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4254585110905757
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP022",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5152112336619529
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.36056159286210604
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3608767757847066
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.38676671651187194
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5776610424735783
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.23989299939271555
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.22258532732347427
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2713840498853843
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.46348798146277237
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.21531801269734924
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19932841524703682
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.25102708181975825
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4458771432274533
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.17012357487090152
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22223626065628335
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4395871777972181
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.1512989490075236
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.22508328037647182
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.43151711817920835
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP023",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5164888241475768
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3604723528295941
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3609630866556344
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.384912210758224
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5775130907891398
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.24219690118442713
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.22378249781253956
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.27048446385943387
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.46390669336439927
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.21610564371409424
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19858593435311997
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2488857037638831
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4447538308445841
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.1696084288970417
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22062573711348962
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.439161879146862
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.1496546637430817
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.22265144282901145
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4305524669073995
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP024",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.4984910178874474
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3489417065527842
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3497611590702415
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.37574543402894867
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5678881192332242
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.23435466866741542
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.21669080877419677
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2655613567212016
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.45874791334522136
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.20108927277542013
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.186849234376538
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.24233392551512237
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.44058935343322436
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.14452435647261277
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.2108375260279009
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.43464120533901135
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.14299570752527452
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.21823730837798896
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.42635073922101946
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP025",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5113732318752923
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3521116094628333
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3529249404237863
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.37829817221877804
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5728705617926835
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.2304630943670511
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.2159318927701795
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2662366650435199
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4612619379309513
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.21138250817184068
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19145749276204882
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.24232260651708437
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4431297511736336
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.15315978582752665
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.21963321930308027
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.44437572462822295
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.1447076220744885
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.21805034393830577
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4286394642601918
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP026",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5242979217457534
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3553396136358202
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.35618929657367526
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3806119248591507
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5785455629013043
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.237391292277787
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.21822639245029005
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.27574979811783795
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4622753224765106
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.20738900988454573
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.18969085720042703
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2508168602237313
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.44223337397517415
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.16364054117940602
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.21824173884681347
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.44628515436402516
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.15427354464532134
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.2267877821895489
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.42851293385534134
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP027",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5264521507468443
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.350552710306633
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.35081681085363015
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.37587389254702924
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5773520628187915
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.22861223762096647
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.2158015248035846
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.273156989265501
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.46847766404199553
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.20400729906299445
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19481885056164447
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.25424705607579223
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4488426382712699
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.17587367465698736
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22116524099985693
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4549061433649145
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.15380987718660694
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.22998968400543326
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4350190501340393
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP028",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5528103488294764
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3622481482698455
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3630879878287396
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3898875368600238
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5906646196268412
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.22425422177178536
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.22331139666880417
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.27407129318295176
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4591139873929358
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.19852352095567413
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19684392552639585
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2471171810983759
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4366741587704478
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.16789799386619375
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.21522468812098938
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4437073466927956
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.1521266265986678
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.21905913332602425
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4224167812005181
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP029",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5466523621955354
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.35000050457349097
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3501484273096399
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.37460481789928896
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5766004467117384
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.2272269172273394
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.21855986457509408
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.27429572410534314
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.46849927340227304
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.18743540113619658
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.18204008616059153
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2458308224814161
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4445601129986065
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.16204405208249886
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.21173972816439462
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4447579094661581
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.14629431154545544
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.2231380231194257
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.43024474782090727
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP030",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5463012195621006
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3379584220229089
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.33812382581790545
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.35758406416574995
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5739570724260309
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.2281344082061217
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.22688490414790488
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.28289881271616535
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4689915386793406
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.1910254639795237
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19070376455704094
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.25519132270423417
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4454249896569252
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.16879188310110232
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.21669426354790422
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.44291167935610704
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.15999743941157965
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23086272067469385
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.43182973939502156
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP031",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5611297876957692
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3541818964936845
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3542564586148816
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3783601088535432
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5871243500935545
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.22083504025541795
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.23198713845886834
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2872259205005384
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.46600795492423197
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.19379950989170008
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19657191761713813
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.26028896499764315
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.44425874717133673
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.16078919263017397
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.2210234364949701
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4455762190423585
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.1728453889772769
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23577613321896213
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.43054621041118896
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 0.1,
+        "interaction": 0.1,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "PP032",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.49449715478494627
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3442036909697657
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.34469003263477727
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3706514456250345
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5640738030508257
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.23378062626194043
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.22883623859593621
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2706822229816515
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.45197286766062633
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.21923739631830907
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.20443016511893686
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.25059595083595987
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.43227611227893564
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.1732285295283006
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.2230734866796684
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.44252471619257927
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.16227205260757754
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.2249496988687914
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4179592816918801
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    }
+  ],
+  "scaffold": [
+    {
+      "outer_group": "diarylheptanoid",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.6322320115016752
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.45016871447056706
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.44919383602804736
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.4537000924769505
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.6101379803942455
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.34598275213744456
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.329871972774413
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.3603385811935594
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.49473091753545007
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.3062495655947936
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.2825903678988356
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.3384097294073512
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4683486500738235
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.22906462981671535
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.29379456912643376
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4715764608321329
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.28599733721688503
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.33072961034595033
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.45945494776819357
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "dihydroflavonol",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.6213282958761883
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.42176374598970384
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.4206258888291779
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.42751606062440184
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.6116576571825619
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.3487865422450578
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.3279680652778572
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.33977270500430984
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.48147315912123395
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.3601986227786705
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.3112343984776106
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.31626791455087
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4493347239012902
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.26667945029553
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.2724244601740236
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.45613048993695776
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.28164642437385645
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.30785025502727464
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.44163515274863896
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "ellagic_acid_polyphenol",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.6193539749879229
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.41544582363910826
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.41421892914392855
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.42104178094894723
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.6124468919921501
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.34228226711595827
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.30591622236452864
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.3363207048558575
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4864499729597467
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.34609010243500493
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.28793435238981774
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.3042936141711197
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.45168793516378986
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.2577211746982976
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.27275408860085304
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.45883190880616886
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.2663433700968536
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.30066020919952346
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.44259297862489927
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "flavan_3_ol",
+      "train_guests": 28,
+      "test_guests": 4,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.7025552661337869
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.4718665768484107
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.4718107663834313
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.47882044280968233
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.6612118806837346
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.38038491905356525
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.36639189223761026
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.4269675133885114
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.5611369032612227
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.38741320150658104
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.36377676570416523
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.41835774042822393
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.5313964955200089
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.3015600570280492
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.4205317619013065
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.5526127262582909
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.33830599501205905
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.4059325593294395
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.5249679651616068
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "flavanone",
+      "train_guests": 29,
+      "test_guests": 3,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.6828130340876748
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.45976823123945787
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.45882660736116654
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.4716765220845522
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.661470921807901
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.34652335059437966
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.3316524571980032
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.39256172241802273
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.5451493377859068
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.3381439692531099
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.3126483187249211
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.37259941624617415
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.5141743330333994
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.2749694671922576
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.38575781217877425
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.5359002951361643
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.3060152425268501
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.3681366886427241
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.508210558228083
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "flavone",
+      "train_guests": 28,
+      "test_guests": 4,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.7128781370861679
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.4570336468979564
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.45592587277835694
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.4733293968893274
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.6743254809444084
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.4330916463556737
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.41141005786399143
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.4568687114115508
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.5645757384721181
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.43955510516997504
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.40330737710216435
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.4428180526569302
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.5286166804124662
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.3273105799888065
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.4491764628715165
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.5497979258989572
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.36379094719401456
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.42657502988172513
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.5201081688894786
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "flavonol",
+      "train_guests": 28,
+      "test_guests": 4,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.7024318217346941
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.47164361293517926
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.4705550866027878
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.47541279762963123
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.6560431603397292
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.4223396389160387
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.401255811586311
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.4563722849204657
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.553999337313496
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.41846561996103354
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.40302435748524523
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.44967519670510825
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.5253705690657109
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.3164685685804057
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.4419317791961852
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.548706555789171
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.3603242215968301
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.4294731926612616
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.516927202805733
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "gallated_flavan_3_ol",
+      "train_guests": 28,
+      "test_guests": 4,
+      "selected_family": "interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.625196800521542
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.5260179910017807
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.5276966415749625
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.5521621788468911
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.6514358078210455
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.2311441501785491
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.2539492423361637
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.3640960483324693
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.5497883118322752
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.26544121690834316
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.2186769317702091
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.3228916003297155
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.5257315225740117
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.24960936027429817
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.3581636344191934
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.5318281702310331
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.2626721742692204
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.32566944707468176
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.5186171764500201
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 0.1,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "hydroxycinnamate_ester",
+      "train_guests": 30,
+      "test_guests": 2,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.6896185646240667
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.500195777709783
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.49955931621106997
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.51058713578554
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.6696699932915479
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.32306137174318267
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.32022277600471855
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.40523222086141375
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.5468278821209797
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.3140588520703289
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.30176604638398
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.38934707192738816
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.5189673110527133
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.28457345833368697
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.4385356080005804
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.5451266699299778
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.3042847413004458
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.3765124631744524
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.5089502647507519
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "phenolic_acid",
+      "train_guests": 27,
+      "test_guests": 5,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.4006074736293357
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3393082448724508
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.34029969805622967
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.35885767815234737
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5412376179509565
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.2842821122823426
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.26316966649966217
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2887264536765465
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.46540979096050145
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.32083700486100825
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.2817909661532705
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.3049367639704056
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.45371631472758067
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.23383716406342714
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.3154026595775203
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.44609842448336984
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.2608336177716951
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.2970669330296587
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4421540255137037
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "phenylethanoid",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5703045744884679
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.43310592244490065
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.43338612607188703
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.44153855275710163
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.6098766391104267
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.37312215506115526
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.32683864839721705
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.35246963364701017
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.48414526559987914
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.4133255248039678
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.34593356049098717
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.3322868852236311
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.45337114494182
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.2626114304414315
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.3506366713261336
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.48533116099469464
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.2997996795959384
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.32003291908168235
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4445643367001311
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 10.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "stilbenoid",
+      "train_guests": 30,
+      "test_guests": 2,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.6391667695204216
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.5055111831182963
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.5055264757723403
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.5097693079564856
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.6719995598547778
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.3929091361585858
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.4013708893565455
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.4824897669033899
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.6015823126075448
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.3832761013317618
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.3831956778502343
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.4639048365646522
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.5788420224247963
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.3556027997702968
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.4825193625012073
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.5901371912448249
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.3792658544191336
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.45651279109336085
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.570561720609322
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 0.1,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    }
+  ],
+  "identical_feature": [
+    {
+      "outer_group": "-1|164.16|57.53|2|2|2|1|1",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.4985007788742793
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3683322873124504
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3690103467541755
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.391401755767343
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5652342502058907
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.25508451574859264
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.24274277557946317
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2875175088851178
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4577800534044387
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.22160239017953123
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.21475178100023973
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.27275354356924514
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.44406824152044516
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.18534241645854158
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.2388119696277422
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.44453089294714043
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.1866889729012096
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.25240678190303184
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.431325999615096
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "-1|170.12|97.99|4|4|1|1|3",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5160797942438056
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3738212688675619
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.37361186049113926
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.39810748112694594
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5748165771372883
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.2502933323232388
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.24361092567741302
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2883176574071296
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4564597737285057
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.22398933746908098
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.21697997364544191
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2728824389146038
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4413298049198517
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.1900053304536775
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.24624937187538204
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4532500541967344
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.188732264274825
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.25284455263397676
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4286855291742754
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "-1|180.159|77.76|3|3|2|1|2",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5161942688329827
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3737156256097802
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.37372291506268757
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3961355733895456
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5743009260650014
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.24942663155662492
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.24371645028804526
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.28690636309011164
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.46122784082899665
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.2191805104185383
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.21391687763089248
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2743488810245284
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.44528722742334503
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.17800436204242628
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.24029733499793826
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.45909036737327563
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.1848729102884435
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.25347964171280934
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4328381211963698
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "-1|194.186|66.76|2|3|3|1|1",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.517287764984806
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.37386496022553417
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3739783453004192
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3945111119936682
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5743152410250512
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.25309963083247466
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.2476049861672557
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.28949063602628466
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4620935122848771
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.2247353405126019
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.22038909413309782
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.27878935546659384
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4454292507386195
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.18889208698212062
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.24696153501125756
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4586206685263404
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.19107588980935508
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.25739456315340786
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.43314491871948224
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "-1|198.174|75.99|2|4|3|1|1",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5129175766210846
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.36867200824941154
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.36889170375791364
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3906448183193204
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5714341708932593
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.24288418329140804
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.23540745770855198
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2828592515376974
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.46270116793491867
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.21067121962978402
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.2057566311760532
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.27168638632284
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4465724958312626
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.17103916769689237
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.24349205024886403
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.45731185310623046
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.18262016574024045
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.25243238615871133
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.43384937591726463
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 0.1,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "-1|270.24|90.9|3|5|1|3|3",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5604361262030545
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.38378066365678765
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3827251949033918
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.403400738247307
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.583609420244621
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.25718271289356437
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.25247451203282056
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.294240791307635
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4609231790709347
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.22050902980836934
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.21965294375917507
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.28201106706277823
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.44087765247926414
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.17882522383885727
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.2454615912381023
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4408933991737233
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.18990637069320254
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.2593470739106023
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4289628519713265
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "-1|304.254|127.45|5|7|1|2|4",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5527514188076595
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.380972606042752
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.37984856659026955
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.40038994809900025
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5805404731302043
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.25400205178682533
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.2536611187090042
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2950879216674269
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4622802546992024
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.21662128271214798
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.22051588690857757
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2832077279310589
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4415091175759199
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.17389781765994983
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.24802745295026302
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4439319272960176
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.1925679818200979
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.2605885716341156
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.42994177804381195
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 0.1,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "-1|318.237|151.59|6|8|1|3|6",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.553521571808088
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.38233593317335657
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.38084538235310755
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3993533323156456
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5757840468626446
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.24729388158441626
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.2407059912587312
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.29236656095831703
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.45748225498320927
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.20852939979894272
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.2067755530238955
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.278778992878278
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4375573699050908
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.16315198638118453
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.23852605942004468
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4385028289356936
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.17711177496868188
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.25290978136985093
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4254973575312801
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "-1|354.311|164.75|6|8|4|1|2",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5548523200385695
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3940134438256901
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.39242175051398936
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.41171083036990164
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5911035649226544
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.24171245859899612
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.25064840285925116
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.3039272444148779
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.45903561443106083
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.19774255730658288
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.21121104846058084
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.27346258144498903
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.43828092872513374
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.15336292796005144
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.23360864252911917
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4288337751763048
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.17603657400433617
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.24564634540512587
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4237370298442802
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 0.1,
+        "interaction": 0.1,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "-1|360.318|144.52|5|7|6|2|4",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5618548683900187
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3822058330312251
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.380705262667052
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.39696244917220386
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5845008208617044
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.22072990286478678
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.22996700408769097
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.29905777172292347
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.463368968521765
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.17416959637089482
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.18412369910177942
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.26351998952178957
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4406906753919683
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.14179783301441956
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22519354084186047
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.42883706702914703
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.1661696286192408
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.24130704790753585
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.42693862120527776
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 0.1,
+        "interaction": 0.1,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "0|154.165|60.69|3|3|2|1|2",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.505152786499922
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3723027047008035
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.371907629781342
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3871323242980233
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5664428114811799
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.24194344813822205
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.2453997300146863
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2750491763747515
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.45649216398986137
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.2114546146489541
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.21224088203524555
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2511315711763333
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4322712577835761
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.16128763867247223
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.21783819507745006
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4323453540949135
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.15276541631828153
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.22560773143450655
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.41852414945648553
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 0.1,
+        "interaction": 0.1,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "0|228.247|60.69|3|3|2|2|3",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5365881899538336
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3866923996236997
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3853313580431937
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3973757494403627
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5795785452855788
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.2441189515971755
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.24675374587252524
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2852783922448669
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.46472155093102335
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.19475694779375394
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.2040935994267263
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.26382119944550203
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.43911454510503456
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.17528138019202516
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.2388223949037846
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4399404061714142
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.1704542157414879
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.24326568217048228
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.42631558961531346
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 0.1,
+        "interaction": 0.1,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "0|254.241|70.67|2|4|1|3|2",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5688911292560777
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.38717222152132846
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3853313236249446
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3972968937977041
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.582321064415348
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.2507418080961048
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.25170015433149795
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2799738604504155
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4563740314443332
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.21706009263179574
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.21737071779064251
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2623567276862837
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4303807669355542
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.17979359863349098
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22822076535460528
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.42582275116361007
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.17090425289271308
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.24038427152977015
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.41841965463625064
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 0.1,
+        "interaction": 0.1,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "0|256.301|38.69|1|3|4|2|1",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5347289271487845
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.37071646289023524
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3701645365229221
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3820966970444161
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5731046439725079
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.23900379765308455
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.23705599739043354
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2726787913425108
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4630518002187032
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.2085023890522103
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.2067331347183495
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2595658983460706
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.44034732526652326
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.1781140096842177
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.2276463724675073
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4344096840776526
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.16882791599863972
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23874905678380878
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.42737334593833615
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "0|270.24|90.9|3|5|1|3|3",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5585698784490416
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.38013576296486634
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.37853179827875083
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3894708460026254
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5779854777798005
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.2505566532048156
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.24336572079577393
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2751721680296183
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.45560453467149575
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.2180990110518863
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.20922513314196545
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2570981323612293
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4323944540159945
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.175921040028005
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22367072572184876
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4249361427818096
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.16954426812616397
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23834397559648932
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.42022086232977623
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "0|272.256|86.99|3|5|1|2|3",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5569283597983872
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.37795936695775184
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3762536870279029
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.38730046415712976
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5768248330150174
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.25602333977733
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.24373097317541945
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2723169110852853
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.45271718499357094
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.22547225653532907
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.2114973649356212
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2556438758859825
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.42968851422695997
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.17903302581758385
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22487394682900694
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.42231560431301807
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.18190137363412548
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.24030721888808737
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4179344921280613
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "0|286.239|111.13|4|6|1|3|4",
+      "train_guests": 29,
+      "test_guests": 3,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5821668340662787
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3773005617233803
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.374790385410624
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.38663963946083085
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5870694177671243
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.24652787507385174
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.24417493550438435
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.27872293300340384
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4605094011920177
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.21701576283428367
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.21475279103064931
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2623957715461318
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.43927420636705167
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.1953230792235152
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.23868989091840911
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.43199403480231874
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.17760312949875254
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.24247482244926963
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4273548593558372
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "0|288.255|107.22|4|6|1|2|4",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5517735730802945
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.37258111666494015
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3707741133911477
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.38215752993557855
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5736539133062271
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.25210111705735205
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.2373207252014939
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2699102122795127
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.45192162452754703
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.22007110632310647
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.20380067464451262
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.24864244895591922
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.42915016447684917
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.17552283598807658
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22102898124810785
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4219503762046928
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.1787294959794368
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.2353329928023417
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.41756641896451513
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "0|290.271|110.38|5|6|1|2|4",
+      "train_guests": 30,
+      "test_guests": 2,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5641222812709706
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3709586352756283
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3685141019430294
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3816581767913476
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5798152709928771
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.22908400380467775
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.23137252726889834
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2725349815910762
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4544065670758205
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.20566549781164975
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19758250648297235
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.24771396705438045
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4320187290725894
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.18820875043665183
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22964168652400735
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4259320520044992
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.16335928556627394
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.22912326377553513
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4205155639926088
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 0.1,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "0|302.194|141.34|4|8|0|4|4",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5454137189551193
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.37018017110971596
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.36771240172425007
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.37792406769419634
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5702219749584779
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.23980097758584978
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.23616776727588898
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2670283883089756
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4594008059252
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.1944762410633144
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19576283343856327
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.239709879950201
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4344585850938777
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.16552083965191386
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.2106995280819293
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.42447291837610485
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.15844303114474204
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.22478144258877777
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.4213144847217109
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 0.1,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "0|302.238|131.36|5|7|1|3|5",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5549540773305285
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3826620176014192
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.381114234657325
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.38838748769885223
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5730688583577825
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.24549509582469672
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.24602719354398883
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.26957662003199684
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4516693950169444
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.21419302712613172
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.21330478516384763
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.24904275637307247
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4283334877989855
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.18135923467373763
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22030780338060674
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.422317476911737
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.16882031331032382
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23075102213991736
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.41622062633292384
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 0.1,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "0|302.282|96.22|3|6|2|2|3",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5541080314543401
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.3826010298944797
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.38138371834335655
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3909411752097735
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5756773773364456
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.24262288868711893
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.23726798964041038
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.26793501965804806
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.451899857373024
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.20633078772709187
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.20002125609136276
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.24327103589165325
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4288157485117823
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.17290239963598644
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.21797720594908104
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.42271293121028275
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.15881533302168227
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.22583007728478136
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.41655678407650626
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "0|306.27|130.61|6|7|1|2|5",
+      "train_guests": 30,
+      "test_guests": 2,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5610498677553799
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.37355197530611217
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.3714187940382532
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.380710395796438
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5764438113149246
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.2455647228308618
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.23465364399938787
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2694868075337897
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4508037804759656
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.21510933911860172
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19980113340000882
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.24738485760456236
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4283249285831013
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.18280261453869767
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22736732780833444
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4210118421061612
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.16384081450365937
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.22832797531812538
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.41690803618469935
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 1.0,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "0|368.385|93.06|2|6|8|2|2",
+      "train_guests": 31,
+      "test_guests": 1,
+      "selected_family": "shape_interaction",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5466130468334112
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.35761427116043515
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.35693144969058244
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.3646114098021686
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5674698731626202
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.2439565130887268
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.24240479526887407
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.2778768445861471
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.460550395819354
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.19478660190283836
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19871703128388632
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2491686408720611
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.43794221487423973
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.16787601441634806
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.22122458242020268
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.4303635274589668
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.16912067614451184
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23262473030953473
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.42522217483232505
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 1.0,
+        "interaction": 0.1,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "0|442.376|177.14|7|10|3|3|7",
+      "train_guests": 30,
+      "test_guests": 2,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5413324961400966
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.4049180188943444
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.40372636407190937
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.41010537039000605
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5666848448015835
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.22620667035927802
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.23366323515093332
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.27242487598056114
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.4407726052695237
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.18870467335287164
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.19331819289783067
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.24906113037167102
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4167988457964623
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.18119647036850062
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.24021524444198197
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.41883615599520774
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.1675156374750929
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.22917320238132943
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.40559986562458084
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 0.1,
+        "interaction": 0.1,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    },
+    {
+      "outer_group": "0|458.375|197.37|8|11|3|3|8",
+      "train_guests": 30,
+      "test_guests": 2,
+      "selected_family": "fingerprint_kernel",
+      "selected_alpha": 1.0,
+      "inner_candidate_mae": [
+        {
+          "family": "host_mean",
+          "alpha": null,
+          "mae": 0.5355416866908213
+        },
+        {
+          "family": "mw",
+          "alpha": 0.1,
+          "mae": 0.4074027435424735
+        },
+        {
+          "family": "mw",
+          "alpha": 1.0,
+          "mae": 0.4068055491319242
+        },
+        {
+          "family": "mw",
+          "alpha": 10.0,
+          "mae": 0.4148223953994356
+        },
+        {
+          "family": "mw",
+          "alpha": 100.0,
+          "mae": 0.5576525035110141
+        },
+        {
+          "family": "additive",
+          "alpha": 0.1,
+          "mae": 0.23733766457720368
+        },
+        {
+          "family": "additive",
+          "alpha": 1.0,
+          "mae": 0.2439450873725047
+        },
+        {
+          "family": "additive",
+          "alpha": 10.0,
+          "mae": 0.27372724548913785
+        },
+        {
+          "family": "additive",
+          "alpha": 100.0,
+          "mae": 0.431389231224605
+        },
+        {
+          "family": "interaction",
+          "alpha": 0.1,
+          "mae": 0.2008348415646582
+        },
+        {
+          "family": "interaction",
+          "alpha": 1.0,
+          "mae": 0.20351651535830612
+        },
+        {
+          "family": "interaction",
+          "alpha": 10.0,
+          "mae": 0.2502759163658047
+        },
+        {
+          "family": "interaction",
+          "alpha": 100.0,
+          "mae": 0.4091317957413055
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 1.0,
+          "mae": 0.18369267268862835
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 10.0,
+          "mae": 0.2377984501134768
+        },
+        {
+          "family": "shape_interaction",
+          "alpha": 100.0,
+          "mae": 0.41352346208156576
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 1.0,
+          "mae": 0.18171605422854817
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 10.0,
+          "mae": 0.23334811396623034
+        },
+        {
+          "family": "fingerprint_kernel",
+          "alpha": 100.0,
+          "mae": 0.39815008901841964
+        }
+      ],
+      "family_selected_alpha": {
+        "host_mean": null,
+        "mw": 1.0,
+        "additive": 0.1,
+        "interaction": 0.1,
+        "shape_interaction": 1.0,
+        "fingerprint_kernel": 1.0
+      }
+    }
+  ]
+}

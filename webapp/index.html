@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>环糊精–多酚候选预测</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<main>
+  <header class="page-header">
+    <div><h1>环糊精–多酚候选预测</h1><p>从分子结构生成特征，预测三类原环糊精的 Vina 分数。</p></div>
+    <span class="local-label" id="environment">正在连接本机模型…</span>
+  </header>
+  <ol class="steps" aria-label="预测流程">
+    <li class="current" id="step1"><span>1</span>上传 SDF</li>
+    <li id="step2"><span>2</span>生成特征</li>
+    <li id="step3"><span>3</span>预测与下载</li>
+  </ol>
+  <div class="workspace">
+    <section class="input-panel" aria-labelledby="input-title">
+      <h2 id="input-title">输入分子结构</h2>
+      <p class="helper">每次一个中性、单组分的多酚分子，SDF 格式，最大 2 MB。2D 或 3D 坐标均可。</p>
+      <div class="dropzone" id="dropzone">
+        <button type="button" id="browse" class="file-button" aria-controls="sdf-file">选择 SDF 文件</button>
+        <span class="drop-hint">或拖放到这里</span>
+        <input id="sdf-file" class="visually-hidden" tabindex="-1" type="file" accept=".sdf,chemical/x-mdl-sdfile" aria-label="SDF 分子结构文件" aria-describedby="filename file-note">
+        <p id="filename">尚未选择文件</p>
+      </div>
+      <div class="input-actions"><button type="button" id="prepare" disabled>生成分子特征</button><button type="button" class="text-button" id="example" disabled>使用桑色素示例</button></div>
+      <p class="helper" id="file-note">上传文件在本机处理。此入口使用中性微状态（电荷 0），不自动调节 pH 或去除盐离子。</p>
+      <p class="message" id="input-message" role="status" aria-live="polite"></p>
+      <div id="molecule" hidden>
+        <div class="molecule-summary">
+          <div id="molecule-image-slot"></div>
+          <dl><dt>分子式</dt><dd id="formula"></dd><dt>结构身份</dt><dd id="identity"></dd><dt>形式电荷</dt><dd>0（中性输入）</dd></dl>
+        </div>
+        <p class="identity-note" id="identity-note"></p>
+        <p class="range-status" id="range-status"></p>
+        <details id="feature-details"><summary>查看 8 项数值特征与训练范围</summary>
+          <div class="table-scroll"><table class="feature-table"><thead><tr><th scope="col">特征</th><th scope="col">本次值</th><th scope="col">训练范围</th></tr></thead><tbody id="feature-rows"></tbody></table></div>
+          <p class="helper">另外生成 2048 位 Morgan 分子指纹（半径 2，含手性）；模型同时输入原环糊精类型。</p>
+        </details>
+      </div>
+    </section>
+    <section class="output-panel" aria-labelledby="output-title">
+      <div class="section-heading"><h2 id="output-title">预测与候选排序</h2><span class="unit">kcal/mol</span></div>
+      <p class="helper">使用提交的优化模型：正则化核回归，α = 1。分数按从小到大排列。</p>
+      <button type="button" id="predict" disabled>开始预测</button>
+      <p class="message" id="prediction-message" role="status" aria-live="polite"></p>
+      <div id="empty-result" class="empty-result"><h3>上传结构后，即可比较三类组合</h3><p>完成特征生成后，点击“开始预测”，获得多酚与原 α、β、γ 环糊精的预测分数及排序。</p></div>
+      <div id="results" hidden>
+        <table class="result-table"><thead><tr><th scope="col">排名</th><th scope="col">原环糊精</th><th scope="col">预测 Vina 分数</th></tr></thead><tbody id="result-rows"></tbody></table>
+        <div class="downloads"><a class="button" id="download-csv">下载结果 CSV</a><a class="secondary-link" id="download-bundle">下载输入与结果 ZIP</a></div>
+        <p class="helper">ZIP 包含原 SDF、特征表、指纹、预测结果和带文件哈希的运行记录。</p>
+      </div>
+      <details class="model-notes"><summary>查看模型机制</summary><p>模型结合分子描述符、原环糊精类型与指纹相似度，通过正则化核回归预测 Vina 对接分数，为原 α、β、γ 环糊精与多酚的组合提供候选排序。</p><p class="version" id="model-version"></p></details>
+    </section>
+  </div>
+  <footer>用途：安排后续对接与实验验证的优先级。全部计算在本机完成，运行结果保存在包内的 web_outputs 文件夹。</footer>
+</main>
+</body>
+</html>

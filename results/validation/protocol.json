@@ -1,0 +1,146 @@
+{
+  "protocol_id": "native_cd_structural_nested_optimization_20261003_v2",
+  "authorization": "User2026-10-03: 同意进行优化",
+  "phase_one_observed_before_this_protocol": true,
+  "phase_one_conclusion": "Guest error decreased but scaffold promotion failed; this phase is retrospective development, not a fresh confirmatory test.",
+  "phase_one_evaluation_sha256": "3a9742627476d5ebe0a4d8cb9d437108687315fca7f25393b5ae02eec38dc5ee",
+  "original_model_sha256": "22a5a1fa63d189e23c795d386eed88a8e34d91853c7fdb5156fbd899e3ac1be5",
+  "source_snapshot_sha256": {
+    "guest_descriptors.csv": "a3dbb21737c9e75b765e9f03ae6493a1639771cb0296148c7531d13a52919c3a",
+    "pair_scores.csv": "73ffeebbdffefb77db6a47f2eeabc031fbd771678d9b09a72f3b592d1a6a0a76"
+  },
+  "feature_inputs_sha256": {
+    "new_features.csv": "53973c07427941e36e5667dd548cbd9c737fbf7e920df1b9361648003f3ac0eb",
+    "fingerprints.json": "44aabff62d9f353e40e5da6a094146b97e63bc80940cab64c85d9e84bf9142af",
+    "feature_provenance.json": "e3b415adc73bc725326efe5a7a7232b71ca85eccd5f40d3bcad7c773aac9500f",
+    "prepare_features.py": "79de672864a02741dfe933517e79bff8f200946033f38d9ff181ffcf679aa07f",
+    "feature_qc.json": "f15c53af1b0405d95d98b67968b8520bffe8142030cae5002ded59568ca36c54",
+    "verify_prepared_features.py": "21154bd044b614094243d896b5ecfc29b2d1d9368306e1bbf68b4a9f84453b05"
+  },
+  "source_code_sha256": {
+    "run.py": "763c8f51599ce97ecabd99c655a514b9805823251bb1017f8cff15666c817ca6",
+    "optimize.py": "1f05a053bdb6fc3bf3aa9998e9e1b79c1c25eada4ddc0bfc872dcc56668dba60",
+    "optimized_model.py": "2a20349a7e083297257008782df2ec8abebd9e85b2914edc49d5579755834c84",
+    "enhanced_model.py": "cf34cc61e791cdac9ea106db6597b4fe7207674dd70a4e57a3ade31ac88464c7",
+    "optimize_features.py": "0075259623d1a8231a966c1f9d34586a4d54b697b3fd3f0cb8752b149ff14c69"
+  },
+  "guest_count": 32,
+  "pair_count": 96,
+  "candidates": [
+    {
+      "family": "host_mean",
+      "alpha": null
+    },
+    {
+      "family": "mw",
+      "alpha": 0.1
+    },
+    {
+      "family": "mw",
+      "alpha": 1.0
+    },
+    {
+      "family": "mw",
+      "alpha": 10.0
+    },
+    {
+      "family": "mw",
+      "alpha": 100.0
+    },
+    {
+      "family": "additive",
+      "alpha": 0.1
+    },
+    {
+      "family": "additive",
+      "alpha": 1.0
+    },
+    {
+      "family": "additive",
+      "alpha": 10.0
+    },
+    {
+      "family": "additive",
+      "alpha": 100.0
+    },
+    {
+      "family": "interaction",
+      "alpha": 0.1
+    },
+    {
+      "family": "interaction",
+      "alpha": 1.0
+    },
+    {
+      "family": "interaction",
+      "alpha": 10.0
+    },
+    {
+      "family": "interaction",
+      "alpha": 100.0
+    },
+    {
+      "family": "shape_interaction",
+      "alpha": 1.0
+    },
+    {
+      "family": "shape_interaction",
+      "alpha": 10.0
+    },
+    {
+      "family": "shape_interaction",
+      "alpha": 100.0
+    },
+    {
+      "family": "fingerprint_kernel",
+      "alpha": 1.0
+    },
+    {
+      "family": "fingerprint_kernel",
+      "alpha": 10.0
+    },
+    {
+      "family": "fingerprint_kernel",
+      "alpha": 100.0
+    }
+  ],
+  "shape_features": [
+    "radius_of_gyration_mean_A",
+    "npr1_mean",
+    "npr2_mean"
+  ],
+  "shape_policy": "Heavy atoms; mass weighted; equal means over all frozen primary conformers. No outcome filtering.",
+  "fingerprint_policy": "Frozen neutral parent SMILES; chiral Morgan radius2,2048bits; no per-bit scaling or filtering",
+  "fingerprint_kernel": "Descriptor interaction linear kernel + weight1 Tanimoto multiplied by (1+centered-CD kernel); train-only centering/intercept",
+  "outer_evaluation": [
+    "guest_id32 LOGO",
+    "scaffold12 LOGO",
+    "original full8 descriptor group26 LOGO sensitivity"
+  ],
+  "inner_selection": "GroupKFold4 by outer grouping field; pooled MAE selects family AND alpha",
+  "selection_ties": "Listed family order then alpha order; tolerance1e-12",
+  "primary_strategy": "nested_selected; per-family results descriptive only; do not choose by outer performance",
+  "promotion_rule": {
+    "guest_mae_lower": true,
+    "guest_rmse_nonincreasing": true,
+    "scaffold_mae_lower": true,
+    "scaffold_rmse_nonincreasing": true,
+    "max_scaffold_per_host_mae_increase_kcal_mol": 0.05,
+    "fixed_oof_guest_bootstrap_improvement_lower95_above_zero": true
+  },
+  "external_test": "Tannic acid labels excluded. Only frozen molecular features read after model fitting; external predictions unvalidated.",
+  "budget": {
+    "local_only": true,
+    "cloud_training": false,
+    "new_docking_jobs": false,
+    "max_candidates": 19,
+    "max_outer_folds": 70,
+    "inner_folds": 4,
+    "fit_upper_bound": 6000,
+    "exact_planned_fits": 5887
+  },
+  "formal_A0_passed": false,
+  "biological_prediction_claim": false,
+  "no_additional_adaptive_feature_round": true,
+  "prior_phase_candidate_promoted": false
+}

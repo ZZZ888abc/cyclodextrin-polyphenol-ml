@@ -1,0 +1,182 @@
+{
+  "files": [
+    {
+      "copied_file": "inputs/polyphenol_library.csv",
+      "sha256": "58c889a6f05f73667442763c7ad9a8ccfbb01fccd97b4ae46c2c65bf6668d7a6",
+      "size_bytes": 24873
+    },
+    {
+      "copied_file": "inputs/g0_manifest.json",
+      "sha256": "ac37158541287ac512956d753826fbf2847bb9d4cafdf132d0071fbf54104098",
+      "size_bytes": 220561
+    },
+    {
+      "copied_file": "inputs/pair_scores.csv",
+      "sha256": "73ffeebbdffefb77db6a47f2eeabc031fbd771678d9b09a72f3b592d1a6a0a76",
+      "size_bytes": 12096
+    },
+    {
+      "copied_file": "inputs/structures/PP001__neutral.sdf",
+      "sha256": "8ea10283f2136c3f34dca1b7ff15fb9a3d6c28299b25f14c7172c39bd4387ad1",
+      "size_bytes": 18650
+    },
+    {
+      "copied_file": "inputs/structures/PP002__neutral.sdf",
+      "sha256": "062f76d9a6613807e4b1fb4abb2814099e693e893815df74540f4e611f4a2fb6",
+      "size_bytes": 18665
+    },
+    {
+      "copied_file": "inputs/structures/PP003__neutral.sdf",
+      "sha256": "8a69801106be0c5202bf5e63f1602672137a0925dfed6a606edf158faad81ff3",
+      "size_bytes": 19135
+    },
+    {
+      "copied_file": "inputs/structures/PP004__neutral.sdf",
+      "sha256": "52d123d7c79f630e449ab76747f7622b89ce06bfa97b072db17021cf1fb98bbb",
+      "size_bytes": 19140
+    },
+    {
+      "copied_file": "inputs/structures/PP005__neutral.sdf",
+      "sha256": "fefffd50ced5b2ad01272de753ca45ad70e07ce3d70868545624bc8d4157f7a0",
+      "size_bytes": 25335
+    },
+    {
+      "copied_file": "inputs/structures/PP006__neutral.sdf",
+      "sha256": "b5c5cada47e7f5fbe8c41c2d086db049776b9ad2a8d055052afb80d8a39231ac",
+      "size_bytes": 25140
+    },
+    {
+      "copied_file": "inputs/structures/PP007__neutral.sdf",
+      "sha256": "520c660d9b1534ef7bd170de14d3d1d39836345853301c1f15bd2b6c518050e9",
+      "size_bytes": 25600
+    },
+    {
+      "copied_file": "inputs/structures/PP008__neutral.sdf",
+      "sha256": "dba49ec6073dd84178fab6a865d80f2022281709d48f755ff093d7ca796ddfd5",
+      "size_bytes": 25610
+    },
+    {
+      "copied_file": "inputs/structures/PP009__neutral.sdf",
+      "sha256": "848087cf51eda1da1b16fb1a7906d5025861745d2dae72d252b3a9ec4ce4c76b",
+      "size_bytes": 7046
+    },
+    {
+      "copied_file": "inputs/structures/PP010__neutral.sdf",
+      "sha256": "8ba5c6e1a062455732804a677b065cef3ea51a0f84c4593096afc35febe76c40",
+      "size_bytes": 3392
+    },
+    {
+      "copied_file": "inputs/structures/PP011__anion_m1_4prime.sdf",
+      "sha256": "9312144e4dec80f157a4a9f598226984331898cfeee1c15e1ec663d89fed5beb",
+      "size_bytes": 3505
+    },
+    {
+      "copied_file": "inputs/structures/PP012__neutral.sdf",
+      "sha256": "3e6380e262cac76807e49cb993570a6afc88406aa978d090c96fb205ad2dc28a",
+      "size_bytes": 6816
+    },
+    {
+      "copied_file": "inputs/structures/PP013__neutral.sdf",
+      "sha256": "d4bc551bd49dad8cd7d9fcd7ffa88866acb223398ee28fbca7530072043d5531",
+      "size_bytes": 6790
+    },
+    {
+      "copied_file": "inputs/structures/PP014__neutral.sdf",
+      "sha256": "44934b104ce57da2ea5e3cf16333bf7e4a82722143e60d26d383ff06d0ed9eb9",
+      "size_bytes": 3307
+    },
+    {
+      "copied_file": "inputs/structures/PP015__anion_m1_7.sdf",
+      "sha256": "95bb6e63f5ce4d62ded44355d1b53813afb0bc6d2136a06a34a33053427dec42",
+      "size_bytes": 3263
+    },
+    {
+      "copied_file": "inputs/structures/PP016__neutral.sdf",
+      "sha256": "66788d8e10ec5827d756844495ca98763bb7f4e90b54f5ee40a50794db65f175",
+      "size_bytes": 3220
+    },
+    {
+      "copied_file": "inputs/structures/PP017__neutral.sdf",
+      "sha256": "ea273a3ff6ded58567f06270b7487b85d0ff38bc85b26b455c7900447ac5265c",
+      "size_bytes": 13972
+    },
+    {
+      "copied_file": "inputs/structures/PP018__neutral.sdf",
+      "sha256": "caad52e7b3af16bb7cf17b59ac04e3d4f2bcf91f9c74def863816d2502938f2c",
+      "size_bytes": 19225
+    },
+    {
+      "copied_file": "inputs/structures/PP019__neutral.sdf",
+      "sha256": "3dd7f9303e86b55c89253bff5bfbba6c711e86a344638444316c8e24fc45e101",
+      "size_bytes": 17805
+    },
+    {
+      "copied_file": "inputs/structures/PP020__anion_m1_7.sdf",
+      "sha256": "dcf26f394fcb7419914ff199671d444a963d0f3a9f542c98ac51ec2a8db34414",
+      "size_bytes": 17895
+    },
+    {
+      "copied_file": "inputs/structures/PP021__anion_m1_carboxylate.sdf",
+      "sha256": "45ba0c20e10f71c365f559fe1ced5792f4c797efee22fd8589de2afaf467e248",
+      "size_bytes": 2222
+    },
+    {
+      "copied_file": "inputs/structures/PP022__anion_m1_carboxylate.sdf",
+      "sha256": "9fd03714bae80fc80df53736d3b10c14b57a166b145c76f041c853aca6083df4",
+      "size_bytes": 4943
+    },
+    {
+      "copied_file": "inputs/structures/PP023__anion_m1_carboxylate.sdf",
+      "sha256": "dd58f8fef8c8666f0cf8b6c432e57e4e343982d920e5fa6dff7badcd9b72d7e1",
+      "size_bytes": 5438
+    },
+    {
+      "copied_file": "inputs/structures/PP024__anion_m1_carboxylate.sdf",
+      "sha256": "21acdd2f38d6f6d9cb5c0d65dabda5a4e79ae2d13b74c3c9f60ed68044e54247",
+      "size_bytes": 2390
+    },
+    {
+      "copied_file": "inputs/structures/PP025__anion_m1_carboxylate.sdf",
+      "sha256": "1c0904ec14fcbe1de3da3eaa51863978c03287eb1adf961080eaea4f1c6c2f84",
+      "size_bytes": 2719
+    },
+    {
+      "copied_file": "inputs/structures/PP026__neutral.sdf",
+      "sha256": "a31ed17e2fb2cde8ec2b6cdd43fa3d0150b4c08d409eb7fc41462df4f9d1fdec",
+      "size_bytes": 3212
+    },
+    {
+      "copied_file": "inputs/structures/PP027__neutral.sdf",
+      "sha256": "715364ea75f10138bd8139248aadc517ea0fa16dc6ec981e9f8de8d37e1791e7",
+      "size_bytes": 14812
+    },
+    {
+      "copied_file": "inputs/structures/PP028__anion_m1_carboxylate.sdf",
+      "sha256": "f8000a9bbf24110fde74f59bdc4a0608716e6a5d45b9a0f6ff575bbaf8d01c2f",
+      "size_bytes": 21810
+    },
+    {
+      "copied_file": "inputs/structures/PP029__neutral.sdf",
+      "sha256": "2d86e46ce4432316b4962683b0129937464a1e7b7a6655b15c1a02747cb93604",
+      "size_bytes": 3212
+    },
+    {
+      "copied_file": "inputs/structures/PP030__neutral_keto_enol.sdf",
+      "sha256": "e7e48b105f62fa622306fb9b2ca9b50d2d05f835cfb5186ef290705cf29c31d0",
+      "size_bytes": 23840
+    },
+    {
+      "copied_file": "inputs/structures/PP031__anion_m1_carboxylate.sdf",
+      "sha256": "c1f86557c105e87f658f74a09d3b319f0de64553861436effd5944d9b80d36aa",
+      "size_bytes": 21305
+    },
+    {
+      "copied_file": "inputs/structures/PP032__neutral.sdf",
+      "sha256": "9fa3c698ba37f5cf6416d34830307d69e05d595421a4d804c20c937b94af48a6",
+      "size_bytes": 12550
+    }
+  ],
+  "raw_bytes_preserved": true,
+  "schema_version": 1,
+  "submission_redaction": "Local machine locations removed; molecular source hashes retained."
+}

@@ -1,0 +1,34 @@
+{
+  "formal_A0_readiness_claim": false,
+  "model_features": [
+    "formal_charge",
+    "molecular_weight",
+    "tpsa",
+    "hbd",
+    "hba",
+    "rotatable_bonds",
+    "aromatic_rings",
+    "phenolic_oxygen_count",
+    "cd_type"
+  ],
+  "nonfeature_fields": [
+    "pair_id",
+    "guest_id",
+    "host_model_id",
+    "scaffold",
+    "status",
+    "scientific_ranking_status"
+  ],
+  "note": "Source-derived engineering data; retrospective surrogate, not formal candidate ranking or biological validation.",
+  "scope": "SCOPED_EXPLORATORY_VINA_SCORE_ONLY",
+  "snapshot_files": {
+    "guest_descriptors.csv": "a3dbb21737c9e75b765e9f03ae6493a1639771cb0296148c7531d13a52919c3a",
+    "pair_scores.csv": "73ffeebbdffefb77db6a47f2eeabc031fbd771678d9b09a72f3b592d1a6a0a76"
+  },
+  "source_files": {
+    "guest_descriptors_v1_0.csv": "773e6ce5743dab3a5a1f6aba9be9c040bf32685a281e9e6e2765256b2dee3515",
+    "pair_metrics_v1_0.csv": "46463bb338ba89000ff7642f2a67e46880caedc382c3cc6c30708c06873c4f4d"
+  },
+  "source_state": "QC_PASSED_NONRANKING / NOT_RELEASED_ENGINEERING_FEATURES_ONLY",
+  "target": "subrun_best_score_kcal_mol_hierarchical_mean"
+}
